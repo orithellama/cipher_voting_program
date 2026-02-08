@@ -1,0 +1,17 @@
+# ===========================================
+# CipherDAO Voting Program Workspace Manifest
+# ===========================================
+
+[workspace]
+members = [
+    "programs/cipher_dao_voting",
+]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"         # Optimize for size (critical for Solana BPF programs)
+lto = false             # Link-time optimization disabled for faster builds
+codegen-units = 1       # Single codegen unit for better optimization
+panic = "abort"         # Abort on panic (no unwinding support in BPF)
+overflow-checks = true  # Keep overflow checks even in release (security)
+debug = false           # No debug symbols in release builds

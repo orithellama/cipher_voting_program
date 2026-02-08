@@ -1,0 +1,15 @@
+[build]
+rustflags = [
+    "-A", "unexpected_cfgs"
+]
+
+[target.bpf-unknown-unknown]
+rustflags = [
+    "-C", "link-arg=-z",
+    "-C", "link-arg=notext",
+    "-A", "unexpected_cfgs"
+]
+
+[target.aarch64-apple-darwin]
+linker = "/usr/bin/clang"
+rustflags = ["-C", "link-arg=--sysroot=${SDKROOT}"]

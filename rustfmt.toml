@@ -1,0 +1,24 @@
+# ---- Stable-safe rustfmt.toml ----
+edition = "2021"
+max_width = 100
+
+# Indentation & newlines
+hard_tabs = false
+tab_spaces = 4
+newline_style = "Unix"
+
+# Heuristics
+use_small_heuristics = "Max"
+
+# Imports & derives
+reorder_imports = true
+merge_derives = true
+
+# Shorthand in struct literals
+use_field_init_shorthand = true
+
+# (Intentionally omitted all nightly-only keys)
+# Examples omitted: wrap_comments, comment_width, normalize_comments,
+# normalize_doc_attributes, format_strings, format_macro_bodies,
+# struct_lit_single_line, imports_granularity, group_imports,
+# force_multiline_blocks, brace_style, trailing_comma="Vertical", unstable_features

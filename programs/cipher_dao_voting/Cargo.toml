@@ -1,0 +1,22 @@
+[package]
+name = "cipher_dao_voting"
+version = "1.0.0"
+edition = "2021"
+authors = ["CipherLabs X Security Team <security@cipherlabsx.com>"]
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# SECURITY NOTE: init-if-needed feature enabled for council credit tracker
+# All PDAs use proper derivation with nonce/bump to prevent re-initialization attacks
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
+anchor-spl  = "0.31.1"
+mpl-token-metadata = { version = "5.0.1", features = ["serde"] }
+
+[features]
+default = []
+no-entrypoint = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]

@@ -1,0 +1,62 @@
+# Rust / Anchor
+/target/
+/build/
+/Anchor.toml.lock
+
+# Local keys
+/programs/orbit_finance/keys
+
+# Anchor generated IDLs & deployments
+/target/idl/
+/target/deploy/
+/target/sbf-solana-solana/
+/test-ledger/
+/.anchor
+
+# Solana local validator state & snapshots
+/.ledger/
+/tests/test-ledger/
+/genesis*.bin
+/genesis*.tar.bz2
+/snapshot-*
+/validator-*.json
+/stake-account-keypair.json
+/vote-account-keypair.json
+/validator-keypair.json
+
+# Node / Next.js
+/node_modules/
+/frontend/node_modules/
+/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/dist/
+/frontend/build/
+
+# Env files & secrets
+/.env
+/.env.local
+/.local
+/.local-validator.pid
+/.validator.log
+/frontend/.env
+/frontend/.env.local
+/frontend/.local
+.env
+.env.local
+
+# Only keep the template
+!.env.example
+
+# Logs & coverage
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+coverage/
+*.log
+
+# IDE / OS artifacts
+.vscode/
+.idea/
+/*.code-workspace
+.DS_Store
