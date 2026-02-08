@@ -78,7 +78,7 @@ anchor test
 ### Deployment
 
 #### Program ID
-- **All Environments**: `Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm`
+- **All Environments**: `..`
 
 #### Devnet Deployment
 ```bash
@@ -104,14 +104,6 @@ anchor deploy --provider.cluster mainnet-beta
 # Initialize DAO (switch to admin wallet first)
 anchor run deploy --provider.cluster mainnet-beta
 ```
-
-**⚠️ Important**: Read [MAINNET_DEPLOYMENT.md](./MAINNET_DEPLOYMENT.md) before deploying to mainnet!
-
-#### Post-Deployment
-- **Explorer**: https://explorer.solana.com/address/Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm?cluster=mainnet-beta
-- **Update Frontend**: Set `NEXT_PUBLIC_VOTING_PROGRAM_ID=Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm`
-
----
 
 ## Program Structure
 
@@ -211,19 +203,6 @@ await program.methods
 
 ---
 
-## Integration with Frontend
-
-The program is designed to integrate seamlessly with your existing CipherDAO Next.js frontend:
-
-1. **Replace Supabase vote API** with on-chain transactions
-2. **Keep Supabase for indexing** (read-only) to maintain fast queries
-3. **Use existing wallet authentication** - no changes needed
-4. **Maintain UX patterns** - transaction signing replaces API calls
-
-See [cipher_dao.MD](./cipher_dao.MD) for detailed integration guide.
-
----
-
 ## Testing
 
 ```bash
@@ -239,28 +218,12 @@ anchor test -- --verbose
 
 ---
 
-## Security Considerations
-
-### Auditing Status
-
-**This program has not been audited.** Use at your own risk.
-
 ### Known Considerations
 
 - **NFT Verification**: Uses Metaplex Token Metadata for ownership verification
 - **Snapshot Timing**: Ownership snapshot taken at first vote, not at proposal creation
 - **Council Credits**: Monthly quota resets based on UTC month boundaries
 - **Clock Dependency**: Proposal timing relies on Solana's Clock sysvar
-
-### Recommended Pre-Launch Actions
-
-1. Complete professional security audit
-2. Deploy to devnet and run comprehensive tests
-3. Bug bounty program on mainnet deployment
-4. Gradual rollout with low-stakes proposals first
-5. Multi-sig control for program upgrades
-
----
 
 ## Documentation
 
@@ -273,7 +236,7 @@ anchor test -- --verbose
 
 ## Contributing
 
-We welcome contributions! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+Feel free to create your own DAO with this program or improve our DAO!
 
 ### Development Workflow
 
@@ -294,7 +257,6 @@ This project is licensed under the MIT License - see [LICENSE](./LICENSE) file f
 
 ## Support
 
-- **Documentation**: [docs.cipherlabsx.com](https://docs.cipherlabsx.com)
-- **Discord**: [Join our community](https://discord.gg/cipher)
+- **Documentation**: [cipherlabsx.com](https://cipherlabsx.com)
 - **Twitter**: [@cipherlabsx](https://twitter.com/cipherlabsx)
 - **Security**: security@cipherlabsx.com
