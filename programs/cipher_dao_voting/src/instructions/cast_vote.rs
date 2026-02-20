@@ -175,7 +175,13 @@ pub fn handler(
                     return Err(DaoError::InvalidCollection.into());
                 }
 
-                owl_count = owl_count.saturating_add(1);
+                // SECURITY FIX VULN-06: Use checked_add instead of saturating_add.
+                // saturating_add silently capped at 255, corrupting owl_count_snapshot
+                // for wallets with 256+ NFTs. checked_add returns an explicit error,
+                // preventing snapshot misreports in the immutable vote record.
+                // In practice, tier 3 is reached at tier_3_threshold owls (default 6),
+                // so providing 256+ NFTs is nonsensical and should be rejected.
+                owl_count = owl_count.checked_add(1).ok_or(DaoError::ArithmeticOverflow)?;
             }
 
             // Require at least 1 Owl NFT

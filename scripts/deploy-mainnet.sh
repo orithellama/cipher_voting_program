@@ -5,7 +5,7 @@
 
 set -e
 
-echo "🚀 CipherDAO Mainnet Deployment Script"
+echo "CipherDAO Mainnet Deployment Script"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo ""
 
@@ -26,18 +26,18 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 
 # Check Solana CLI
 if ! command -v solana &> /dev/null; then
-    echo "${RED}❌ Solana CLI not found. Install from https://docs.solana.com/cli/install-solana-cli-tools${NC}"
+    echo "${RED}Solana CLI not found. Install from https://docs.solana.com/cli/install-solana-cli-tools${NC}"
     exit 1
 fi
 
 # Check Anchor CLI
 if ! command -v anchor &> /dev/null; then
-    echo "${RED}❌ Anchor CLI not found. Install with: cargo install --git https://github.com/coral-xyz/anchor anchor-cli${NC}"
+    echo "${RED}Anchor CLI not found. Install with: cargo install --git https://github.com/coral-xyz/anchor anchor-cli${NC}"
     exit 1
 fi
 
-echo "${GREEN}✅ Solana CLI: $(solana --version)${NC}"
-echo "${GREEN}✅ Anchor CLI: $(anchor --version)${NC}"
+echo "${GREEN}Solana CLI: $(solana --version)${NC}"
+echo "${GREEN}Anchor CLI: $(anchor --version)${NC}"
 echo ""
 
 # Check cluster
@@ -48,12 +48,12 @@ CURRENT_CLUSTER=$(solana config get | grep "RPC URL" | awk '{print $3}')
 echo "Current cluster: $CURRENT_CLUSTER"
 
 if [[ ! "$CURRENT_CLUSTER" == *"mainnet"* ]]; then
-    echo "${RED}❌ Not connected to mainnet-beta${NC}"
+    echo "${RED}Not connected to mainnet-beta${NC}"
     echo "Run: solana config set --url mainnet-beta"
     exit 1
 fi
 
-echo "${GREEN}✅ Connected to mainnet-beta${NC}"
+echo "${GREEN}Connected to mainnet-beta${NC}"
 echo ""
 
 # Check wallet balance
@@ -68,12 +68,12 @@ echo "Balance: $BALANCE SOL"
 
 # Check if balance is sufficient (need ~3 SOL)
 if (( $(echo "$BALANCE < 3.0" | bc -l) )); then
-    echo "${RED}❌ Insufficient balance. Need at least 3 SOL for deployment.${NC}"
+    echo "${RED}Insufficient balance. Need at least 3 SOL for deployment.${NC}"
     echo "Current balance: $BALANCE SOL"
     exit 1
 fi
 
-echo "${GREEN}✅ Sufficient balance for deployment${NC}"
+echo "${GREEN}Sufficient balance for deployment${NC}"
 echo ""
 
 # Confirm deployment
@@ -99,12 +99,12 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 anchor build
 
 if [ ! -f "target/deploy/cipher_dao_voting.so" ]; then
-    echo "${RED}❌ Build failed. Binary not found.${NC}"
+    echo "${RED}Build failed. Binary not found.${NC}"
     exit 1
 fi
 
 BINARY_SIZE=$(ls -lh target/deploy/cipher_dao_voting.so | awk '{print $5}')
-echo "${GREEN}✅ Build successful (Binary size: $BINARY_SIZE)${NC}"
+echo "${GREEN}Build successful (Binary size: $BINARY_SIZE)${NC}"
 echo ""
 
 # Deploy
@@ -116,12 +116,12 @@ echo ""
 anchor deploy --provider.cluster mainnet-beta
 
 if [ $? -ne 0 ]; then
-    echo "${RED}❌ Deployment failed.${NC}"
+    echo "${RED}Deployment failed.${NC}"
     exit 1
 fi
 
 echo ""
-echo "${GREEN}✅ Program deployed successfully!${NC}"
+echo "${GREEN}Program deployed successfully!${NC}"
 echo ""
 
 # Verify deployment
@@ -132,7 +132,7 @@ solana program show $PROGRAM_ID
 
 echo ""
 echo "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo "${GREEN}✅ MAINNET DEPLOYMENT COMPLETE!${NC}"
+echo "${GREEN}MAINNET DEPLOYMENT COMPLETE!${NC}"
 echo "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo ""
 echo "Program ID: $PROGRAM_ID"

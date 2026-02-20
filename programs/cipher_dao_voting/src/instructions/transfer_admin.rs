@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use crate::{error::DaoError, events::AdminTransferProposed, state::DaoConfig};
 
-/// SECURITY FIX #4: Two-step admin transfer (Step 1)
+/// SECURITY FIX #4: Two-step admin transfer — propose
 ///
 /// Current admin proposes a new admin. The new admin must call accept_admin to complete transfer.
 /// This prevents accidental admin lockout due to typos or wrong addresses.

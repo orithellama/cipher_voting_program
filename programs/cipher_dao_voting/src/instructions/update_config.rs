@@ -75,8 +75,12 @@ pub fn handler(
         dao_config.council_monthly_quota = quota;
     }
 
-    // Update admin if provided (transfer admin authority)
+    // Update admin if provided (immediate single-step transfer)
+    // SECURITY FIX VULN-04: Mirror the same guards used in transfer_admin.rs to
+    // prevent permanent admin lockout via Pubkey::default() or the System program.
     if let Some(admin_key) = new_admin {
+        require!(admin_key != Pubkey::default(), DaoError::InvalidAdmin);
+        require!(admin_key != System::id(), DaoError::InvalidAdmin);
         msg!("Admin authority transferring from {} to {}", dao_config.admin, admin_key);
         dao_config.admin = admin_key;
     }

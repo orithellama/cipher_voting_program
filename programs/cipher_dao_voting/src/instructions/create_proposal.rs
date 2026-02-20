@@ -54,7 +54,11 @@ pub fn handler(
     );
 
     // Validate pass threshold
-    require!(pass_threshold <= 100, DaoError::InvalidThreshold);
+    // SECURITY FIX VULN-01: Enforce pass_threshold > 0 to prevent a zero-threshold
+    // proposal from passing with 0% yes votes when quorum is met.
+    // In should_pass(): threshold_scaled = total_gp * 0 = 0, so yes_pct (0) >= 0 is
+    // always TRUE, meaning a proposal with 100% NO votes would still pass.
+    require!(pass_threshold > 0 && pass_threshold <= 100, DaoError::InvalidThreshold);
 
     // SECURITY FIX #13: Validate start time is not in the past
     require!(

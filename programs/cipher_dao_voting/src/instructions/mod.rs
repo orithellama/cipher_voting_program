@@ -1,6 +1,7 @@
 pub mod accept_admin;
 pub mod cancel_proposal;
 pub mod cast_vote;
+pub mod close_council_credits;
 pub mod close_vote;
 pub mod create_proposal;
 pub mod finalize_proposal;
@@ -14,6 +15,8 @@ pub use accept_admin::*;
 pub use cancel_proposal::*;
 #[allow(ambiguous_glob_reexports)]
 pub use cast_vote::*;
+#[allow(ambiguous_glob_reexports)]
+pub use close_council_credits::*;
 #[allow(ambiguous_glob_reexports)]
 pub use close_vote::*;
 #[allow(ambiguous_glob_reexports)]

@@ -1,0 +1,2746 @@
+CipherDAO Voting — Kani Full Proof
+Generated: Fri Feb 20 21:40:11 CET 2026
+Harnesses: 34
+══════════════════════════════════════════════════════
+
+── prove_calculate_gp_below_tier1 ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.40s
+Checking harness dao_proofs::prove_calculate_gp_below_tier1...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a2dea2de504fe5f7__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs30prove_calculate_gp_below_tier1.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00255075s
+size of program expression: 225 steps
+slicing removed 89 assignments
+Generated 2 VCC(s), 2 remaining after simplification
+Runtime Postprocess Equation: 3.6708e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000221042s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 6.375e-06s
+Solving with CaDiCaL 2.0.0
+95 variables, 221 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 5.9208e-05s
+Runtime decision procedure: 0.000314708s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+96 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000141875s
+Runtime decision procedure: 0.000154125s
+
+RESULTS:
+Check 1: dao_proofs::prove_calculate_gp_below_tier1.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Below tier-1 threshold must yield 0 GP""
+	 - Location: src/dao_proofs.rs:97:5 in function dao_proofs::prove_calculate_gp_below_tier1
+
+
+SUMMARY:
+ ** 0 of 1 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.012457625s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_calculate_gp_tier1_band ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_calculate_gp_tier1_band...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-0f9e77933f6a422c__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs29prove_calculate_gp_tier1_band.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.0034725s
+size of program expression: 297 steps
+slicing removed 104 assignments
+Generated 2 VCC(s), 2 remaining after simplification
+Runtime Postprocess Equation: 6.5208e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000334584s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.208e-06s
+Solving with CaDiCaL 2.0.0
+176 variables, 429 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 7.3833e-05s
+Runtime decision procedure: 0.000437666s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+177 variables, 430 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000159041s
+Runtime decision procedure: 0.000171083s
+
+RESULTS:
+Check 1: dao_proofs::prove_calculate_gp_tier1_band.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Tier-1 band must return tier_1_power""
+	 - Location: src/dao_proofs.rs:131:5 in function dao_proofs::prove_calculate_gp_tier1_band
+
+
+SUMMARY:
+ ** 0 of 1 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.0131985s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_calculate_gp_tier2_band ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.10s
+Checking harness dao_proofs::prove_calculate_gp_tier2_band...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-94f651fe3ef8123f__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs29prove_calculate_gp_tier2_band.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00443217s
+size of program expression: 386 steps
+slicing removed 148 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 5.6458e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000376125s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.917e-06s
+Solving with CaDiCaL 2.0.0
+187 variables, 475 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000184333s
+Runtime decision procedure: 0.000601042s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+188 variables, 476 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.00013925s
+Runtime decision procedure: 0.000151791s
+
+RESULTS:
+Check 1: dao_proofs::prove_calculate_gp_tier2_band.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Tier-2 band must return tier_2_power""
+	 - Location: src/dao_proofs.rs:167:5 in function dao_proofs::prove_calculate_gp_tier2_band
+
+Check 2: dao_proofs::prove_calculate_gp_tier2_band.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Tier-2 power must exceed Tier-1 power""
+	 - Location: src/dao_proofs.rs:168:5 in function dao_proofs::prove_calculate_gp_tier2_band
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.018564085s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_calculate_gp_tier3_and_above ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_calculate_gp_tier3_and_above...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-70cb95aa33fe4e6d__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs34prove_calculate_gp_tier3_and_above.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00491492s
+size of program expression: 499 steps
+slicing removed 204 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 6.0708e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000434041s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.958e-06s
+Solving with CaDiCaL 2.0.0
+197 variables, 501 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000286041s
+Runtime decision procedure: 0.000756291s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+198 variables, 502 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 2.5083e-05s
+Runtime decision procedure: 3.9583e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_calculate_gp_tier3_and_above.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Tier-3 and above must return tier_3_power""
+	 - Location: src/dao_proofs.rs:201:5 in function dao_proofs::prove_calculate_gp_tier3_and_above
+
+Check 2: dao_proofs::prove_calculate_gp_tier3_and_above.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Tier-3 power must exceed Tier-2 power""
+	 - Location: src/dao_proofs.rs:202:5 in function dao_proofs::prove_calculate_gp_tier3_and_above
+
+Check 3: dao_proofs::prove_calculate_gp_tier3_and_above.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""Tier-3 power must not exceed maximum cap of 100""
+	 - Location: src/dao_proofs.rs:203:5 in function dao_proofs::prove_calculate_gp_tier3_and_above
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.02061575s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_calculate_gp_monotone_non_decreasing ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_calculate_gp_monotone_non_decreasing...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a84700077ccfe884__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_calculate_gp_monotone_non_decreasing.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.0101518s
+size of program expression: 552 steps
+slicing removed 258 assignments
+Generated 146 VCC(s), 2 remaining after simplification
+Runtime Postprocess Equation: 6.5458e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000500084s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.792e-06s
+Solving with CaDiCaL 2.0.0
+396 variables, 828 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 8.6333e-05s
+Runtime decision procedure: 0.000620709s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+397 variables, 829 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000846541s
+Runtime decision procedure: 0.000859042s
+
+RESULTS:
+Check 1: dao_proofs::prove_calculate_gp_monotone_non_decreasing.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""More owls must never yield less governance power (monotone)""
+	 - Location: src/dao_proofs.rs:242:5 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing
+
+Check 2: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.1
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 3: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.2
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 4: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.3
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 5: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.4
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 6: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.5
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 7: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.6
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 8: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.7
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 9: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.8
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 10: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.9
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 11: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.10
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 12: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.11
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 13: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.12
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:228:21 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 14: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.13
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 15: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.14
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 16: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.15
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 17: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.16
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 18: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.17
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 19: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.18
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 20: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.19
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 21: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.20
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 22: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.21
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 23: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.22
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 24: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.23
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 25: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.24
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:229:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 26: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.25
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 27: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.26
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 28: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.27
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 29: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.28
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 30: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.29
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 31: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.30
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 32: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.31
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 33: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.32
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 34: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.33
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 35: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.34
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 36: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.35
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 37: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.36
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:230:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 38: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.37
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 39: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.38
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 40: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.39
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 41: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.40
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 42: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.41
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 43: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.42
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 44: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.43
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 45: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.44
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 46: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.45
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 47: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.46
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 48: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.47
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 49: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.48
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:231:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 50: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.49
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 51: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.50
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 52: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.51
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 53: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.52
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 54: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.53
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 55: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.54
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 56: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.55
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 57: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.56
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 58: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.57
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 59: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.58
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 60: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.59
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 61: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.60
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:232:28 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 62: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.61
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 63: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.62
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 64: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.63
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 65: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.64
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 66: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.65
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 67: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.66
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 68: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.67
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer NULL"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 69: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.68
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer invalid"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 70: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.69
+	 - Status: SUCCESS
+	 - Description: "dereference failure: deallocated dynamic object"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 71: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.70
+	 - Status: SUCCESS
+	 - Description: "dereference failure: dead object"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 72: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.71
+	 - Status: SUCCESS
+	 - Description: "dereference failure: pointer outside object bounds"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+Check 73: dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}.pointer_dereference.72
+	 - Status: SUCCESS
+	 - Description: "dereference failure: invalid integer address"
+	 - Location: src/dao_proofs.rs:233:13 in function dao_proofs::prove_calculate_gp_monotone_non_decreasing::{closure#0}
+
+
+SUMMARY:
+ ** 0 of 73 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.025176875s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_yes_votes_gp_increment_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.12s
+Checking harness dao_proofs::prove_yes_votes_gp_increment_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-b66e8819029c1162__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_yes_votes_gp_increment_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 255 column 1 function dao_proofs::prove_yes_votes_gp_increment_safe thread 0
+Runtime Symex: 0.00612779s
+size of program expression: 489 steps
+slicing removed 237 assignments
+Generated 12 VCC(s), 12 remaining after simplification
+Runtime Postprocess Equation: 6.9083e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000851209s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 1.1459e-05s
+Solving with CaDiCaL 2.0.0
+1012 variables, 3513 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 9.925e-05s
+Runtime decision procedure: 0.000997207s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1013 variables, 3514 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00230671s
+Runtime decision procedure: 0.00233304s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1014 variables, 3515 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.00222929s
+Runtime decision procedure: 0.00224929s
+
+RESULTS:
+Check 1: dao_proofs::prove_yes_votes_gp_increment_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:255:1 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 2: dao_proofs::prove_yes_votes_gp_increment_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to subtract with overflow"
+	 - Location: src/dao_proofs.rs:268:27 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 3: dao_proofs::prove_yes_votes_gp_increment_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "assertion failed: current > u64::MAX - power"
+	 - Location: src/dao_proofs.rs:268:9 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 4: dao_proofs::prove_yes_votes_gp_increment_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:265:28 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 5: dao_proofs::prove_yes_votes_gp_increment_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val == current + power"
+	 - Location: src/dao_proofs.rs:265:9 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 6: dao_proofs::prove_yes_votes_gp_increment_safe.assertion.5
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val > current"
+	 - Location: src/dao_proofs.rs:266:9 in function dao_proofs::prove_yes_votes_gp_increment_safe
+
+Check 7: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+
+SUMMARY:
+ ** 0 of 7 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.028440166s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_no_votes_gp_increment_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.09s
+Checking harness dao_proofs::prove_no_votes_gp_increment_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-31b86162f34c3272__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_no_votes_gp_increment_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 276 column 1 function dao_proofs::prove_no_votes_gp_increment_safe thread 0
+Runtime Symex: 0.00637233s
+size of program expression: 489 steps
+slicing removed 237 assignments
+Generated 12 VCC(s), 12 remaining after simplification
+Runtime Postprocess Equation: 7.4042e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00107225s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 6.292e-06s
+Solving with CaDiCaL 2.0.0
+1012 variables, 3513 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000102292s
+Runtime decision procedure: 0.001233s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1013 variables, 3514 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00215408s
+Runtime decision procedure: 0.00218533s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1014 variables, 3515 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.00222358s
+Runtime decision procedure: 0.00224425s
+
+RESULTS:
+Check 1: dao_proofs::prove_no_votes_gp_increment_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:276:1 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 2: dao_proofs::prove_no_votes_gp_increment_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to subtract with overflow"
+	 - Location: src/dao_proofs.rs:289:27 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 3: dao_proofs::prove_no_votes_gp_increment_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "assertion failed: current > u64::MAX - power"
+	 - Location: src/dao_proofs.rs:289:9 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 4: dao_proofs::prove_no_votes_gp_increment_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:286:28 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 5: dao_proofs::prove_no_votes_gp_increment_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val == current + power"
+	 - Location: src/dao_proofs.rs:286:9 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 6: dao_proofs::prove_no_votes_gp_increment_safe.assertion.5
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val > current"
+	 - Location: src/dao_proofs.rs:287:9 in function dao_proofs::prove_no_votes_gp_increment_safe
+
+Check 7: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+
+SUMMARY:
+ ** 0 of 7 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.028715668s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_yes_votes_council_increment_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_yes_votes_council_increment_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-9bddb02a1dbfb420__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_yes_votes_council_increment_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 297 column 1 function dao_proofs::prove_yes_votes_council_increment_safe thread 0
+Runtime Symex: 0.00543821s
+size of program expression: 418 steps
+slicing removed 208 assignments
+Generated 10 VCC(s), 10 remaining after simplification
+Runtime Postprocess Equation: 6.25e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000467291s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 8.125e-06s
+Solving with CaDiCaL 2.0.0
+361 variables, 1052 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 8.1416e-05s
+Runtime decision procedure: 0.000689292s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+362 variables, 1053 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 5.1e-05s
+Runtime decision procedure: 8.125e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+363 variables, 1054 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000824917s
+Runtime decision procedure: 0.000846208s
+
+RESULTS:
+Check 1: dao_proofs::prove_yes_votes_council_increment_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:297:1 in function dao_proofs::prove_yes_votes_council_increment_safe
+
+Check 2: dao_proofs::prove_yes_votes_council_increment_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: current == u32::MAX"
+	 - Location: src/dao_proofs.rs:305:9 in function dao_proofs::prove_yes_votes_council_increment_safe
+
+Check 3: dao_proofs::prove_yes_votes_council_increment_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:302:28 in function dao_proofs::prove_yes_votes_council_increment_safe
+
+Check 4: dao_proofs::prove_yes_votes_council_increment_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val == current + 1"
+	 - Location: src/dao_proofs.rs:302:9 in function dao_proofs::prove_yes_votes_council_increment_safe
+
+Check 5: dao_proofs::prove_yes_votes_council_increment_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val > current"
+	 - Location: src/dao_proofs.rs:303:9 in function dao_proofs::prove_yes_votes_council_increment_safe
+
+Check 6: core::num::<impl u32>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u32>::checked_add
+
+
+SUMMARY:
+ ** 0 of 6 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.01999246s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_no_votes_council_increment_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_no_votes_council_increment_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a4a59979bf9c4ac0__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs37prove_no_votes_council_increment_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 313 column 1 function dao_proofs::prove_no_votes_council_increment_safe thread 0
+Runtime Symex: 0.00499271s
+size of program expression: 418 steps
+slicing removed 208 assignments
+Generated 10 VCC(s), 10 remaining after simplification
+Runtime Postprocess Equation: 5.0875e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000453s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.708e-06s
+Solving with CaDiCaL 2.0.0
+361 variables, 1052 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 5.6e-05s
+Runtime decision procedure: 0.000551667s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+362 variables, 1053 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.8375e-05s
+Runtime decision procedure: 6.5583e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+363 variables, 1054 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000898333s
+Runtime decision procedure: 0.000912834s
+
+RESULTS:
+Check 1: core::num::<impl u32>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u32>::checked_add
+
+Check 2: dao_proofs::prove_no_votes_council_increment_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:313:1 in function dao_proofs::prove_no_votes_council_increment_safe
+
+Check 3: dao_proofs::prove_no_votes_council_increment_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: current == u32::MAX"
+	 - Location: src/dao_proofs.rs:321:9 in function dao_proofs::prove_no_votes_council_increment_safe
+
+Check 4: dao_proofs::prove_no_votes_council_increment_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:318:28 in function dao_proofs::prove_no_votes_council_increment_safe
+
+Check 5: dao_proofs::prove_no_votes_council_increment_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val == current + 1"
+	 - Location: src/dao_proofs.rs:318:9 in function dao_proofs::prove_no_votes_council_increment_safe
+
+Check 6: dao_proofs::prove_no_votes_council_increment_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val > current"
+	 - Location: src/dao_proofs.rs:319:9 in function dao_proofs::prove_no_votes_council_increment_safe
+
+
+SUMMARY:
+ ** 0 of 6 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.018575331s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_proposal_count_increment_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_proposal_count_increment_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-cb5f02af02604500__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs35prove_proposal_count_increment_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 329 column 1 function dao_proofs::prove_proposal_count_increment_safe thread 0
+Runtime Symex: 0.00517733s
+size of program expression: 406 steps
+slicing removed 202 assignments
+Generated 10 VCC(s), 10 remaining after simplification
+Runtime Postprocess Equation: 8.8042e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.0006395s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.792e-06s
+Solving with CaDiCaL 2.0.0
+681 variables, 2012 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 6.9583e-05s
+Runtime decision procedure: 0.000753834s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+682 variables, 2013 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 7.7917e-05s
+Runtime decision procedure: 9.6792e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+683 variables, 2014 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.00298054s
+Runtime decision procedure: 0.00299608s
+
+RESULTS:
+Check 1: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 2: dao_proofs::prove_proposal_count_increment_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:329:1 in function dao_proofs::prove_proposal_count_increment_safe
+
+Check 3: dao_proofs::prove_proposal_count_increment_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: count == u64::MAX"
+	 - Location: src/dao_proofs.rs:337:9 in function dao_proofs::prove_proposal_count_increment_safe
+
+Check 4: dao_proofs::prove_proposal_count_increment_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:334:28 in function dao_proofs::prove_proposal_count_increment_safe
+
+Check 5: dao_proofs::prove_proposal_count_increment_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val == count + 1"
+	 - Location: src/dao_proofs.rs:334:9 in function dao_proofs::prove_proposal_count_increment_safe
+
+Check 6: dao_proofs::prove_proposal_count_increment_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: new_val > count"
+	 - Location: src/dao_proofs.rs:335:9 in function dao_proofs::prove_proposal_count_increment_safe
+
+
+SUMMARY:
+ ** 0 of 6 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.022524709s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_yes_pct_scaled_overflow_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_yes_pct_scaled_overflow_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-7f4aa21fcab19943__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs34prove_yes_pct_scaled_overflow_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 345 column 1 function dao_proofs::prove_yes_pct_scaled_overflow_safe thread 0
+Runtime Symex: 0.00579512s
+size of program expression: 463 steps
+slicing removed 226 assignments
+Generated 9 VCC(s), 9 remaining after simplification
+Runtime Postprocess Equation: 6.3666e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00104004s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.709e-06s
+Solving with CaDiCaL 2.0.0
+1135 variables, 4976 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000108125s
+Runtime decision procedure: 0.00119187s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1136 variables, 4977 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 7.4209e-05s
+Runtime decision procedure: 9.3042e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1137 variables, 4978 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00497367s
+Runtime decision procedure: 0.00499825s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1138 variables, 4979 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.169661s
+Runtime decision procedure: 0.169696s
+
+RESULTS:
+Check 1: dao_proofs::prove_yes_pct_scaled_overflow_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:345:1 in function dao_proofs::prove_yes_pct_scaled_overflow_safe
+
+Check 2: dao_proofs::prove_yes_pct_scaled_overflow_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: yes_votes > u64::MAX / 100"
+	 - Location: src/dao_proofs.rs:355:9 in function dao_proofs::prove_yes_pct_scaled_overflow_safe
+
+Check 3: dao_proofs::prove_yes_pct_scaled_overflow_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to multiply with overflow"
+	 - Location: src/dao_proofs.rs:350:28 in function dao_proofs::prove_yes_pct_scaled_overflow_safe
+
+Check 4: dao_proofs::prove_yes_pct_scaled_overflow_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: yes_pct == yes_votes * 100"
+	 - Location: src/dao_proofs.rs:350:9 in function dao_proofs::prove_yes_pct_scaled_overflow_safe
+
+Check 5: dao_proofs::prove_yes_pct_scaled_overflow_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: yes_pct > yes_votes"
+	 - Location: src/dao_proofs.rs:352:13 in function dao_proofs::prove_yes_pct_scaled_overflow_safe
+
+
+SUMMARY:
+ ** 0 of 5 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.19663304s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_threshold_scaled_overflow_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_threshold_scaled_overflow_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-cdea51fcfdbdae13__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_threshold_scaled_overflow_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 363 column 1 function dao_proofs::prove_threshold_scaled_overflow_safe thread 0
+Runtime Symex: 0.00536867s
+size of program expression: 361 steps
+slicing removed 164 assignments
+Generated 11 VCC(s), 11 remaining after simplification
+Runtime Postprocess Equation: 5.6917e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00418542s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.208e-06s
+Solving with CaDiCaL 2.0.0
+5538 variables, 26728 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000797334s
+Runtime decision procedure: 0.00505537s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+5539 variables, 26729 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00130083s
+Runtime decision procedure: 0.00133975s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+5540 variables, 26730 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 30.382s
+Runtime decision procedure: 30.382s
+
+RESULTS:
+Check 1: dao_proofs::prove_threshold_scaled_overflow_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:363:1 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 2: dao_proofs::prove_threshold_scaled_overflow_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to divide by zero"
+	 - Location: src/dao_proofs.rs:374:28 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 3: dao_proofs::prove_threshold_scaled_overflow_safe.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to divide by zero"
+	 - Location: src/dao_proofs.rs:374:28 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 4: dao_proofs::prove_threshold_scaled_overflow_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "assertion failed: total_gp > u64::MAX / pass_threshold as u64"
+	 - Location: src/dao_proofs.rs:374:9 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 5: dao_proofs::prove_threshold_scaled_overflow_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: "attempt to multiply with overflow"
+	 - Location: src/dao_proofs.rs:372:37 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 6: dao_proofs::prove_threshold_scaled_overflow_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: threshold_scaled == total_gp * pass_threshold as u64"
+	 - Location: src/dao_proofs.rs:372:9 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+Check 7: dao_proofs::prove_threshold_scaled_overflow_safe.division-by-zero.1
+	 - Status: SUCCESS
+	 - Description: "division by zero"
+	 - Location: src/dao_proofs.rs:374:28 in function dao_proofs::prove_threshold_scaled_overflow_safe
+
+
+SUMMARY:
+ ** 0 of 7 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 30.413067s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_owl_count_checked_add_safe ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.59s
+Checking harness dao_proofs::prove_owl_count_checked_add_safe...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-ae7f2f1c25d2fdba__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_owl_count_checked_add_safe.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 386 column 1 function dao_proofs::prove_owl_count_checked_add_safe thread 0
+Runtime Symex: 0.00453417s
+size of program expression: 306 steps
+slicing removed 149 assignments
+Generated 10 VCC(s), 10 remaining after simplification
+Runtime Postprocess Equation: 4.4208e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000286667s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5e-06s
+Solving with CaDiCaL 2.0.0
+121 variables, 332 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.6958e-05s
+Runtime decision procedure: 0.000373459s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+122 variables, 333 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.1e-05s
+Runtime decision procedure: 4.8792e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+123 variables, 334 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000132583s
+Runtime decision procedure: 0.000144542s
+
+RESULTS:
+Check 1: core::num::<impl u8>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u8>::checked_add
+
+Check 2: dao_proofs::prove_owl_count_checked_add_safe.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:386:1 in function dao_proofs::prove_owl_count_checked_add_safe
+
+Check 3: dao_proofs::prove_owl_count_checked_add_safe.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""checked_add returns None only at u8::MAX (255) — ArithmeticOverflow error fired""
+	 - Location: src/dao_proofs.rs:395:9 in function dao_proofs::prove_owl_count_checked_add_safe
+
+Check 4: dao_proofs::prove_owl_count_checked_add_safe.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:391:30 in function dao_proofs::prove_owl_count_checked_add_safe
+
+Check 5: dao_proofs::prove_owl_count_checked_add_safe.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""Normal increment: exact +1""
+	 - Location: src/dao_proofs.rs:391:9 in function dao_proofs::prove_owl_count_checked_add_safe
+
+Check 6: dao_proofs::prove_owl_count_checked_add_safe.assertion.4
+	 - Status: SUCCESS
+	 - Description: ""Count must strictly increase""
+	 - Location: src/dao_proofs.rs:392:9 in function dao_proofs::prove_owl_count_checked_add_safe
+
+
+SUMMARY:
+ ** 0 of 6 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.017109876s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_zero_total_gp_never_passes ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_zero_total_gp_never_passes...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-57f09a1add1a0e27__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_zero_total_gp_never_passes.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00437238s
+size of program expression: 407 steps
+slicing removed 225 assignments
+Generated 3 VCC(s), 1 remaining after simplification
+Runtime Postprocess Equation: 3.8916e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000250208s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.708e-06s
+Solving with CaDiCaL 2.0.0
+159 variables, 175 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.5542e-05s
+Runtime decision procedure: 0.000312874s
+
+RESULTS:
+Check 1: dao_proofs::prove_zero_total_gp_never_passes.assertion.1
+	 - Status: SUCCESS
+	 - Description: "internal error: entered unreachable code: "
+	 - Location: src/dao_proofs.rs:423:9 in function dao_proofs::prove_zero_total_gp_never_passes
+
+Check 2: dao_proofs::prove_zero_total_gp_never_passes.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Zero governance votes must never pass""
+	 - Location: src/dao_proofs.rs:426:5 in function dao_proofs::prove_zero_total_gp_never_passes
+
+Check 3: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 4: std::option::unwrap_failed.assertion.1
+	 - Status: SUCCESS
+	 - Description: "called `Option::unwrap()` on a `None` value"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/option.rs:2175:5 in function std::option::unwrap_failed
+
+Check 5: std::option::Option::<u64>::unwrap.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/option.rs:1014:15 in function std::option::Option::<u64>::unwrap
+
+
+SUMMARY:
+ ** 0 of 5 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.012600833s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_quorum_not_met_never_passes ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_quorum_not_met_never_passes...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-8b4bf53a68cdc44a__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_quorum_not_met_never_passes.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 442 column 26 function dao_proofs::prove_quorum_not_met_never_passes thread 0
+aborting path on assume(false) at file src/dao_proofs.rs line 455 column 9 function dao_proofs::prove_quorum_not_met_never_passes thread 0
+Runtime Symex: 0.0053385s
+size of program expression: 423 steps
+slicing removed 193 assignments
+Generated 5 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 4.9459e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000660875s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.625e-06s
+Solving with CaDiCaL 2.0.0
+847 variables, 2148 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 8.3667e-05s
+Runtime decision procedure: 0.000783666s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+848 variables, 2149 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.4375e-05s
+Runtime decision procedure: 2.5125e-05s
+
+RESULTS:
+Check 1: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 2: dao_proofs::prove_quorum_not_met_never_passes.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:442:26 in function dao_proofs::prove_quorum_not_met_never_passes
+
+Check 3: dao_proofs::prove_quorum_not_met_never_passes.assertion.1
+	 - Status: SUCCESS
+	 - Description: "internal error: entered unreachable code: "
+	 - Location: src/dao_proofs.rs:455:9 in function dao_proofs::prove_quorum_not_met_never_passes
+
+Check 4: dao_proofs::prove_quorum_not_met_never_passes.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Unmet quorum must always cause rejection""
+	 - Location: src/dao_proofs.rs:458:5 in function dao_proofs::prove_quorum_not_met_never_passes
+
+
+SUMMARY:
+ ** 0 of 4 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.016489541s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_threshold_zero_now_rejected ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.10s
+Checking harness dao_proofs::prove_threshold_zero_now_rejected...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-4f43d6ac2d7a1265__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_threshold_zero_now_rejected.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00241354s
+size of program expression: 237 steps
+slicing removed 111 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 2.7084e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000186125s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.125e-06s
+Solving with CaDiCaL 2.0.0
+49 variables, 103 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.7667e-05s
+Runtime decision procedure: 0.000270541s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+50 variables, 104 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.5625e-05s
+Runtime decision procedure: 3.7792e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+51 variables, 105 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.1958e-05s
+Runtime decision procedure: 3.3541e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+52 variables, 106 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.0459e-05s
+Runtime decision procedure: 1.95e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_threshold_zero_now_rejected.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Positive threshold <= 100 must be accepted""
+	 - Location: src/dao_proofs.rs:483:9 in function dao_proofs::prove_threshold_zero_now_rejected
+
+Check 2: dao_proofs::prove_threshold_zero_now_rejected.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Threshold > 100 must be rejected""
+	 - Location: src/dao_proofs.rs:485:9 in function dao_proofs::prove_threshold_zero_now_rejected
+
+Check 3: dao_proofs::prove_threshold_zero_now_rejected.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""FIX-01 CONFIRMED: zero threshold is now rejected at proposal creation""
+	 - Location: src/dao_proofs.rs:481:9 in function dao_proofs::prove_threshold_zero_now_rejected
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.010290375s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_threshold_100_requires_unanimous_yes ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_threshold_100_requires_unanimous_yes...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-35f0dbf340d0a416__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_threshold_100_requires_unanimous_yes.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/lib.rs line 0 column 0 function dao_proofs::prove_threshold_100_requires_unanimous_yes thread 0
+Runtime Symex: 0.0099965s
+size of program expression: 562 steps
+slicing removed 316 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 9.9833e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00143571s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.333e-06s
+Solving with CaDiCaL 2.0.0
+2024 variables, 7119 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00018075s
+Runtime decision procedure: 0.00166308s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+2025 variables, 7120 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.96357s
+Runtime decision procedure: 1.9636s
+
+RESULTS:
+Check 1: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 2: dao_proofs::prove_threshold_100_requires_unanimous_yes.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/lib.rs:0:0 in function dao_proofs::prove_threshold_100_requires_unanimous_yes
+
+Check 3: dao_proofs::prove_threshold_100_requires_unanimous_yes.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Threshold=100% must reject any proposal with at least one NO vote""
+	 - Location: src/dao_proofs.rs:520:5 in function dao_proofs::prove_threshold_100_requires_unanimous_yes
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 1.988877s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_threshold_51_enforces_majority ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_threshold_51_enforces_majority...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-84050dd6361f9628__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_threshold_51_enforces_majority.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/lib.rs line 0 column 0 function dao_proofs::prove_threshold_51_enforces_majority thread 0
+Runtime Symex: 0.00738475s
+size of program expression: 455 steps
+slicing removed 238 assignments
+Generated 5 VCC(s), 5 remaining after simplification
+Runtime Postprocess Equation: 7.6542e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00127208s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.708e-06s
+Solving with CaDiCaL 2.0.0
+1664 variables, 7089 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00012975s
+Runtime decision procedure: 0.00144238s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1665 variables, 7090 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000110625s
+Runtime decision procedure: 0.000129459s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1666 variables, 7091 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.088334s
+Runtime decision procedure: 0.0883662s
+
+RESULTS:
+Check 1: dao_proofs::prove_threshold_51_enforces_majority.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:535:25 in function dao_proofs::prove_threshold_51_enforces_majority
+
+Check 2: dao_proofs::prove_threshold_51_enforces_majority.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/lib.rs:0:0 in function dao_proofs::prove_threshold_51_enforces_majority
+
+Check 3: dao_proofs::prove_threshold_51_enforces_majority.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Exactly 50% yes must fail with a 51% threshold""
+	 - Location: src/dao_proofs.rs:553:5 in function dao_proofs::prove_threshold_51_enforces_majority
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.10824079s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_unlimited_wallet_always_has_credits ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_unlimited_wallet_always_has_credits...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-f9e8710aef99c9bf__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs41prove_unlimited_wallet_always_has_credits.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00167312s
+size of program expression: 168 steps
+slicing removed 88 assignments
+Generated 2 VCC(s), 1 remaining after simplification
+Runtime Postprocess Equation: 1.7208e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 6.6583e-05s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.625e-06s
+Solving with CaDiCaL 2.0.0
+1 variables, 0 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.5042e-05s
+Runtime decision procedure: 0.00013475s
+
+RESULTS:
+Check 1: dao_proofs::prove_unlimited_wallet_always_has_credits.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Unlimited wallet must always have credits remaining""
+	 - Location: src/dao_proofs.rs:572:5 in function dao_proofs::prove_unlimited_wallet_always_has_credits
+
+
+SUMMARY:
+ ** 0 of 1 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.007428208s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_normal_wallet_limited_by_quota ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_normal_wallet_limited_by_quota...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-eefe3ffcff910c1f__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_normal_wallet_limited_by_quota.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00190921s
+size of program expression: 196 steps
+slicing removed 86 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 2.5083e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000146625s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.417e-06s
+Solving with CaDiCaL 2.0.0
+35 variables, 59 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.85e-05s
+Runtime decision procedure: 0.000217126s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+36 variables, 60 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.2958e-05s
+Runtime decision procedure: 3.5333e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+37 variables, 61 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.4667e-05s
+Runtime decision procedure: 2.5458e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_normal_wallet_limited_by_quota.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: has_credits"
+	 - Location: src/dao_proofs.rs:587:9 in function dao_proofs::prove_normal_wallet_limited_by_quota
+
+Check 2: dao_proofs::prove_normal_wallet_limited_by_quota.assertion.2
+	 - Status: SUCCESS
+	 - Description: "assertion failed: !has_credits"
+	 - Location: src/dao_proofs.rs:589:9 in function dao_proofs::prove_normal_wallet_limited_by_quota
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.009707167s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_increment_used_saturating_never_panics ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_increment_used_saturating_never_panics...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-c778f3b87680ff6e__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs44prove_increment_used_saturating_never_panics.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00383667s
+size of program expression: 399 steps
+slicing removed 192 assignments
+Generated 10 VCC(s), 9 remaining after simplification
+Runtime Postprocess Equation: 4.1542e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00031375s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.208e-06s
+Solving with CaDiCaL 2.0.0
+104 variables, 306 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 5.6958e-05s
+Runtime decision procedure: 0.000409418s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+105 variables, 307 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000282s
+Runtime decision procedure: 0.000300666s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+106 variables, 308 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 2.85e-05s
+Runtime decision procedure: 4.05e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_increment_used_saturating_never_panics.assertion.1
+	 - Status: SUCCESS
+	 - Description: "assertion failed: result >= used_count"
+	 - Location: src/dao_proofs.rs:602:5 in function dao_proofs::prove_increment_used_saturating_never_panics
+
+Check 2: dao_proofs::prove_increment_used_saturating_never_panics.assertion.2
+	 - Status: SUCCESS
+	 - Description: "assertion failed: result <= u8::MAX"
+	 - Location: src/dao_proofs.rs:603:5 in function dao_proofs::prove_increment_used_saturating_never_panics
+
+Check 3: dao_proofs::prove_increment_used_saturating_never_panics.assertion.3
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:606:27 in function dao_proofs::prove_increment_used_saturating_never_panics
+
+Check 4: dao_proofs::prove_increment_used_saturating_never_panics.assertion.4
+	 - Status: SUCCESS
+	 - Description: "assertion failed: result == used_count + 1"
+	 - Location: src/dao_proofs.rs:606:9 in function dao_proofs::prove_increment_used_saturating_never_panics
+
+Check 5: dao_proofs::prove_increment_used_saturating_never_panics.assertion.5
+	 - Status: SUCCESS
+	 - Description: "assertion failed: result == u8::MAX"
+	 - Location: src/dao_proofs.rs:608:9 in function dao_proofs::prove_increment_used_saturating_never_panics
+
+
+SUMMARY:
+ ** 0 of 5 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.0155935s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_increment_used_no_op_for_unlimited ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_increment_used_no_op_for_unlimited...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-150dc602510dd4df__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs40prove_increment_used_no_op_for_unlimited.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00141992s
+size of program expression: 150 steps
+slicing removed 78 assignments
+Generated 2 VCC(s), 1 remaining after simplification
+Runtime Postprocess Equation: 1.6416e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 5.9583e-05s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.916e-06s
+Solving with CaDiCaL 2.0.0
+1 variables, 0 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.2709e-05s
+Runtime decision procedure: 0.000127417s
+
+RESULTS:
+Check 1: dao_proofs::prove_increment_used_no_op_for_unlimited.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""increment_used must be a no-op for unlimited wallets""
+	 - Location: src/dao_proofs.rs:626:5 in function dao_proofs::prove_increment_used_no_op_for_unlimited
+
+
+SUMMARY:
+ ** 0 of 1 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.007478917s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_vote_rejected_before_starts_at ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_vote_rejected_before_starts_at...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-25352394bdf7de41__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_vote_rejected_before_starts_at.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00297017s
+size of program expression: 227 steps
+slicing removed 92 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 3.4417e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00067075s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.167e-06s
+Solving with CaDiCaL 2.0.0
+1094 variables, 2818 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000139834s
+Runtime decision procedure: 0.000847166s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1095 variables, 2819 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 5.1042e-05s
+Runtime decision procedure: 6.8584e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1096 variables, 2820 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.8833e-05s
+Runtime decision procedure: 3.0625e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_vote_rejected_before_starts_at.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:647:22 in function dao_proofs::prove_vote_rejected_before_starts_at
+
+Check 2: dao_proofs::prove_vote_rejected_before_starts_at.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Vote before starts_at must be rejected""
+	 - Location: src/dao_proofs.rs:652:5 in function dao_proofs::prove_vote_rejected_before_starts_at
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.012413791s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_vote_rejected_in_last_60_seconds ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_vote_rejected_in_last_60_seconds...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-99231fffb6bbb097__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_vote_rejected_in_last_60_seconds.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00384596s
+size of program expression: 282 steps
+slicing removed 116 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 4.9583e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000956s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.042e-06s
+Solving with CaDiCaL 2.0.0
+1663 variables, 4840 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000447291s
+Runtime decision procedure: 0.00144517s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1664 variables, 4841 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000233875s
+Runtime decision procedure: 0.000254167s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1665 variables, 4842 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.0485376s
+Runtime decision procedure: 0.0485559s
+
+RESULTS:
+Check 1: dao_proofs::prove_vote_rejected_in_last_60_seconds.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:667:23 in function dao_proofs::prove_vote_rejected_in_last_60_seconds
+
+Check 2: dao_proofs::prove_vote_rejected_in_last_60_seconds.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:667:23 in function dao_proofs::prove_vote_rejected_in_last_60_seconds
+
+Check 3: dao_proofs::prove_vote_rejected_in_last_60_seconds.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""Votes in the 60-second buffer zone must be rejected""
+	 - Location: src/dao_proofs.rs:674:5 in function dao_proofs::prove_vote_rejected_in_last_60_seconds
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.06713413s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_vote_accepted_in_valid_window ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_vote_accepted_in_valid_window...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-72c53345c86c5d60__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs35prove_vote_accepted_in_valid_window.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00355813s
+size of program expression: 270 steps
+slicing removed 110 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 4.425e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000977917s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.292e-06s
+Solving with CaDiCaL 2.0.0
+1662 variables, 4710 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000165917s
+Runtime decision procedure: 0.00118492s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1663 variables, 4711 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0134775s
+Runtime decision procedure: 0.01351s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1664 variables, 4712 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.0229258s
+Runtime decision procedure: 0.0229894s
+
+RESULTS:
+Check 1: dao_proofs::prove_vote_accepted_in_valid_window.assertion.1
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:688:23 in function dao_proofs::prove_vote_accepted_in_valid_window
+
+Check 2: dao_proofs::prove_vote_accepted_in_valid_window.assertion.2
+	 - Status: SUCCESS
+	 - Description: "attempt to add with overflow"
+	 - Location: src/dao_proofs.rs:688:23 in function dao_proofs::prove_vote_accepted_in_valid_window
+
+Check 3: dao_proofs::prove_vote_accepted_in_valid_window.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""Votes within the valid window must be accepted""
+	 - Location: src/dao_proofs.rs:695:5 in function dao_proofs::prove_vote_accepted_in_valid_window
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.052828625s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_ends_at_buffer_saturating_never_underflows ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_ends_at_buffer_saturating_never_underflows...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-53c22ba62d7549ee__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs48prove_ends_at_buffer_saturating_never_underflows.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/dao_proofs.rs line 707 column 1 function dao_proofs::prove_ends_at_buffer_saturating_never_underflows thread 0
+Runtime Symex: 0.00599454s
+size of program expression: 539 steps
+slicing removed 260 assignments
+Generated 9 VCC(s), 9 remaining after simplification
+Runtime Postprocess Equation: 6.6584e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000822125s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.625e-06s
+Solving with CaDiCaL 2.0.0
+1050 variables, 2984 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 7.7792e-05s
+Runtime decision procedure: 0.00094375s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1051 variables, 2985 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 9.7875e-05s
+Runtime decision procedure: 0.000119917s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+1052 variables, 2986 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.0159168s
+Runtime decision procedure: 0.015935s
+
+RESULTS:
+Check 1: dao_proofs::prove_ends_at_buffer_saturating_never_underflows.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Result must stay at or above i64::MIN""
+	 - Location: src/dao_proofs.rs:713:5 in function dao_proofs::prove_ends_at_buffer_saturating_never_underflows
+
+Check 2: dao_proofs::prove_ends_at_buffer_saturating_never_underflows.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Buffer must be at or before ends_at""
+	 - Location: src/dao_proofs.rs:714:5 in function dao_proofs::prove_ends_at_buffer_saturating_never_underflows
+
+Check 3: dao_proofs::prove_ends_at_buffer_saturating_never_underflows.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/dao_proofs.rs:707:1 in function dao_proofs::prove_ends_at_buffer_saturating_never_underflows
+
+Check 4: dao_proofs::prove_ends_at_buffer_saturating_never_underflows.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""Underflow: saturating_sub clamps to i64::MIN""
+	 - Location: src/dao_proofs.rs:720:9 in function dao_proofs::prove_ends_at_buffer_saturating_never_underflows
+
+Check 5: dao_proofs::prove_ends_at_buffer_saturating_never_underflows.assertion.4
+	 - Status: SUCCESS
+	 - Description: ""No underflow: result equals exact subtraction""
+	 - Location: src/dao_proofs.rs:718:9 in function dao_proofs::prove_ends_at_buffer_saturating_never_underflows
+
+
+SUMMARY:
+ ** 0 of 5 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.035272792s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_transfer_admin_rejects_default_pubkey ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_transfer_admin_rejects_default_pubkey...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-9079a697b4a28aac__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_default_pubkey.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00216613s
+size of program expression: 209 steps
+slicing removed 98 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 2.6167e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000159709s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.125e-06s
+Solving with CaDiCaL 2.0.0
+74 variables, 88 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.85e-05s
+Runtime decision procedure: 0.000229125s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+75 variables, 89 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 1.8917e-05s
+Runtime decision procedure: 3.1791e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+76 variables, 90 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.4125e-05s
+Runtime decision procedure: 2.3416e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_transfer_admin_rejects_default_pubkey.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Non-zero pubkey must be accepted""
+	 - Location: src/dao_proofs.rs:742:9 in function dao_proofs::prove_transfer_admin_rejects_default_pubkey
+
+Check 2: dao_proofs::prove_transfer_admin_rejects_default_pubkey.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Zero pubkey must be rejected as new admin""
+	 - Location: src/dao_proofs.rs:740:9 in function dao_proofs::prove_transfer_admin_rejects_default_pubkey
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.009143459s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_transfer_admin_rejects_system_program ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_transfer_admin_rejects_system_program...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a0567d4cc21c8082__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_system_program.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00200967s
+size of program expression: 211 steps
+slicing removed 97 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 2.65e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00022125s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.958e-06s
+Solving with CaDiCaL 2.0.0
+150 variables, 499 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.0083e-05s
+Runtime decision procedure: 0.000290916s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+151 variables, 500 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.2584e-05s
+Runtime decision procedure: 4.5042e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+152 variables, 501 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 2.3e-05s
+Runtime decision procedure: 3.2625e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_transfer_admin_rejects_system_program.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Valid pubkey must be accepted""
+	 - Location: src/dao_proofs.rs:760:9 in function dao_proofs::prove_transfer_admin_rejects_system_program
+
+Check 2: dao_proofs::prove_transfer_admin_rejects_system_program.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Zero and System ID must both be rejected""
+	 - Location: src/dao_proofs.rs:758:9 in function dao_proofs::prove_transfer_admin_rejects_system_program
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.009023167s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_update_config_now_guards_zero_pubkey ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_update_config_now_guards_zero_pubkey...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-7a7af544b25afba0__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_update_config_now_guards_zero_pubkey.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00318983s
+size of program expression: 334 steps
+slicing removed 157 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 3.1334e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000308167s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.834e-06s
+Solving with CaDiCaL 2.0.0
+219 variables, 702 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.4625e-05s
+Runtime decision procedure: 0.000386667s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+220 variables, 703 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.9375e-05s
+Runtime decision procedure: 4.3167e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+221 variables, 704 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.875e-05s
+Runtime decision procedure: 4.0917e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+222 variables, 705 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.1417e-05s
+Runtime decision procedure: 2.1208e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_update_config_now_guards_zero_pubkey.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""FIX-04 CONFIRMED: update_config and transfer_admin now share the same admin validation""
+	 - Location: src/dao_proofs.rs:791:5 in function dao_proofs::prove_update_config_now_guards_zero_pubkey
+
+Check 2: dao_proofs::prove_update_config_now_guards_zero_pubkey.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""update_config correctly rejects zero pubkey after VULN-04 fix""
+	 - Location: src/dao_proofs.rs:797:9 in function dao_proofs::prove_update_config_now_guards_zero_pubkey
+
+Check 3: dao_proofs::prove_update_config_now_guards_zero_pubkey.assertion.3
+	 - Status: SUCCESS
+	 - Description: ""update_config correctly rejects System ID after VULN-04 fix""
+	 - Location: src/dao_proofs.rs:801:9 in function dao_proofs::prove_update_config_now_guards_zero_pubkey
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.011347417s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_tier_thresholds_ascending_validation ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
+Checking harness dao_proofs::prove_tier_thresholds_ascending_validation...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-b110e06cae4600e7__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_tier_thresholds_ascending_validation.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00416012s
+size of program expression: 436 steps
+slicing removed 201 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 4.2583e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000309667s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 4.667e-06s
+Solving with CaDiCaL 2.0.0
+114 variables, 313 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 7.3667e-05s
+Runtime decision procedure: 0.000421416s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+115 variables, 314 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.5333e-05s
+Runtime decision procedure: 5.9708e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+116 variables, 315 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 5.3834e-05s
+Runtime decision procedure: 6.5666e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_tier_thresholds_ascending_validation.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Non-ascending thresholds must be rejected""
+	 - Location: src/dao_proofs.rs:823:9 in function dao_proofs::prove_tier_thresholds_ascending_validation
+
+Check 2: dao_proofs::prove_tier_thresholds_ascending_validation.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Strictly ascending thresholds must be accepted""
+	 - Location: src/dao_proofs.rs:825:9 in function dao_proofs::prove_tier_thresholds_ascending_validation
+
+Check 3: dao_proofs::prove_tier_thresholds_ascending_validation.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: t1 != t2 && t2 != t3 && t1 != t3"
+	 - Location: src/dao_proofs.rs:829:9 in function dao_proofs::prove_tier_thresholds_ascending_validation
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.014742458s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_tier_powers_ascending_validation ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
+Checking harness dao_proofs::prove_tier_powers_ascending_validation...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-fccd776ae91cd458__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_tier_powers_ascending_validation.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.00266054s
+size of program expression: 280 steps
+slicing removed 121 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 2.7791e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000204417s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.25e-06s
+Solving with CaDiCaL 2.0.0
+61 variables, 117 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 3.8292e-05s
+Runtime decision procedure: 0.000271584s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+62 variables, 118 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 2.2333e-05s
+Runtime decision procedure: 3.3792e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+63 variables, 119 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.45e-05s
+Runtime decision procedure: 2.3583e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_tier_powers_ascending_validation.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Non-ascending powers must be rejected""
+	 - Location: src/dao_proofs.rs:845:9 in function dao_proofs::prove_tier_powers_ascending_validation
+
+Check 2: dao_proofs::prove_tier_powers_ascending_validation.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Strictly ascending powers must be accepted""
+	 - Location: src/dao_proofs.rs:847:9 in function dao_proofs::prove_tier_powers_ascending_validation
+
+
+SUMMARY:
+ ** 0 of 2 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.010710417s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_tier_powers_capped_at_100 ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
+Checking harness dao_proofs::prove_tier_powers_capped_at_100...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-21b6f1a5d32103a4__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs31prove_tier_powers_capped_at_100.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Runtime Symex: 0.0049705s
+size of program expression: 445 steps
+slicing removed 220 assignments
+Generated 6 VCC(s), 6 remaining after simplification
+Runtime Postprocess Equation: 7.3959e-05s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.000387208s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5e-06s
+Solving with CaDiCaL 2.0.0
+161 variables, 373 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 8.4375e-05s
+Runtime decision procedure: 0.000510083s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+162 variables, 374 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 4.7125e-05s
+Runtime decision procedure: 6.5209e-05s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+163 variables, 375 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 1.575e-05s
+Runtime decision procedure: 3.45e-05s
+
+RESULTS:
+Check 1: dao_proofs::prove_tier_powers_capped_at_100.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""Any power > 100 must be rejected""
+	 - Location: src/dao_proofs.rs:865:9 in function dao_proofs::prove_tier_powers_capped_at_100
+
+Check 2: dao_proofs::prove_tier_powers_capped_at_100.assertion.2
+	 - Status: SUCCESS
+	 - Description: ""Max tier power must not exceed 100""
+	 - Location: src/dao_proofs.rs:869:9 in function dao_proofs::prove_tier_powers_capped_at_100
+
+Check 3: dao_proofs::prove_tier_powers_capped_at_100.assertion.3
+	 - Status: SUCCESS
+	 - Description: "assertion failed: max_possible_gp <= 100"
+	 - Location: src/dao_proofs.rs:871:9 in function dao_proofs::prove_tier_powers_capped_at_100
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.017910084s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_council_veto_blocks_passing_gp ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_council_veto_blocks_passing_gp...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-e83387816728802c__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_council_veto_blocks_passing_gp.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/lib.rs line 0 column 0 function dao_proofs::prove_council_veto_blocks_passing_gp thread 0
+Runtime Symex: 0.018591s
+size of program expression: 1159 steps
+slicing removed 725 assignments
+Generated 5 VCC(s), 5 remaining after simplification
+Runtime Postprocess Equation: 0.000230834s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00311629s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 6.584e-06s
+Solving with CaDiCaL 2.0.0
+4098 variables, 15285 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000448792s
+Runtime decision procedure: 0.00363958s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+4099 variables, 15286 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000135708s
+Runtime decision procedure: 0.000159625s
+
+RESULTS:
+Check 1: dao_proofs::prove_council_veto_blocks_passing_gp.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/lib.rs:0:0 in function dao_proofs::prove_council_veto_blocks_passing_gp
+
+Check 2: dao_proofs::prove_council_veto_blocks_passing_gp.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""FIX-02 CONFIRMED: Council veto blocks the proposal even with GP conditions met""
+	 - Location: src/dao_proofs.rs:941:5 in function dao_proofs::prove_council_veto_blocks_passing_gp
+
+Check 3: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 4: core::num::<impl u32>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u32>::checked_add
+
+
+SUMMARY:
+ ** 0 of 4 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.040354084s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+── prove_no_council_votes_gp_alone_decides ──
+Kani Rust Verifier 0.67.0 (cargo plugin)
+   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
+Checking harness dao_proofs::prove_no_council_votes_gp_alone_decides...
+CBMC 6.8.0 (cbmc-6.8.0)
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
+Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-23c8c4475c8eb370__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs39prove_no_council_votes_gp_alone_decides.out
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+aborting path on assume(false) at file src/lib.rs line 0 column 0 function dao_proofs::prove_no_council_votes_gp_alone_decides thread 0
+Runtime Symex: 0.0108599s
+size of program expression: 600 steps
+slicing removed 326 assignments
+Generated 4 VCC(s), 4 remaining after simplification
+Runtime Postprocess Equation: 0.000109375s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.00246637s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 5.375e-06s
+Solving with CaDiCaL 2.0.0
+3385 variables, 13582 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.000329791s
+Runtime decision procedure: 0.00284958s
+Running propositional reduction
+Solving with CaDiCaL 2.0.0
+3386 variables, 13583 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 9.4417e-05s
+Runtime decision procedure: 0.000112834s
+
+RESULTS:
+Check 1: core::num::<impl u64>::checked_add.arithmetic_overflow.1
+	 - Status: SUCCESS
+	 - Description: "attempt to compute `unchecked_add` which would overflow"
+	 - Location: ../../../../runner/.rustup/toolchains/nightly-2025-11-21-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/num/uint_macros.rs:658:31 in function core::num::<impl u64>::checked_add
+
+Check 2: dao_proofs::prove_no_council_votes_gp_alone_decides.unreachable.1
+	 - Status: SUCCESS
+	 - Description: "unreachable code"
+	 - Location: src/lib.rs:0:0 in function dao_proofs::prove_no_council_votes_gp_alone_decides
+
+Check 3: dao_proofs::prove_no_council_votes_gp_alone_decides.assertion.1
+	 - Status: SUCCESS
+	 - Description: ""FIX-02: When no council votes exist, GP quorum + threshold alone decide passage""
+	 - Location: src/dao_proofs.rs:993:5 in function dao_proofs::prove_no_council_votes_gp_alone_decides
+
+
+SUMMARY:
+ ** 0 of 3 failed
+
+VERIFICATION:- SUCCESSFUL
+Verification Time: 0.026138669s
+
+Manual Harness Summary:
+Complete - 1 successfully verified harnesses, 0 failures, 1 total.
+
+══════════════════════════════════════════════════════
+Full proof complete: Fri Feb 20 21:40:58 CET 2026

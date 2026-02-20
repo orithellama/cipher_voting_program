@@ -136,17 +136,17 @@ impl Proposal {
     /// Calculates whether proposal should pass based on current votes
     ///
     /// # Logic
-    /// - Passes if: total_gp >= min_quorum AND (yes_gp / total_gp) >= pass_threshold
-    /// - Otherwise: Fails
+    /// 1. GP quorum must be met: total_gp >= min_quorum_gp
+    /// 2. GP threshold must be met: (yes_gp / total_gp) >= pass_threshold
+    /// 3. SECURITY FIX VULN-02: If any council votes exist, council must also agree
+    ///    (simple majority: yes_council > no_council). A council majority-no or tie
+    ///    vetoes the proposal even when GP conditions are satisfied.
     ///
     /// # Returns
-    /// `true` if proposal meets quorum and threshold requirements
+    /// `true` if all three conditions are satisfied
     ///
     /// # Errors
     /// Returns ArithmeticOverflow if vote totals overflow during calculation
-    ///
-    /// # Security Fix #7
-    /// Changed from silent failure (.unwrap_or(u64::MAX)) to explicit error propagation
     pub fn should_pass(&self) -> Result<bool> {
         // SECURITY FIX #7: Explicit overflow checking instead of silent failure
         let total_gp = self
@@ -155,15 +155,15 @@ impl Proposal {
             .ok_or(error!(crate::error::DaoError::ArithmeticOverflow))?;
 
         if total_gp == 0 {
-            return Ok(false); // No votes cast
+            return Ok(false); // No governance votes cast
         }
 
-        // Check quorum
+        // Check GP quorum
         if total_gp < self.min_quorum_gp {
             return Ok(false);
         }
 
-        // Check threshold (yes_gp / total_gp) >= (pass_threshold / 100)
+        // Check GP threshold (yes_gp / total_gp) >= (pass_threshold / 100)
         // Avoid division: yes_gp * 100 >= total_gp * pass_threshold
         let yes_pct = self
             .yes_votes_gp
@@ -174,6 +174,31 @@ impl Proposal {
             .checked_mul(self.pass_threshold as u64)
             .ok_or(error!(crate::error::DaoError::ArithmeticOverflow))?;
 
-        Ok(yes_pct >= threshold_scaled)
+        if yes_pct < threshold_scaled {
+            return Ok(false);
+        }
+
+        // SECURITY FIX VULN-02: Council votes are now a real co-requirement.
+        // If any council votes were cast, they must also show a simple majority (yes > no).
+        // A tie or majority-no acts as a council veto blocking the proposal.
+        // If no council votes were cast at all, the GP result stands alone.
+        let total_council = self
+            .yes_votes_council
+            .checked_add(self.no_votes_council)
+            .ok_or(error!(crate::error::DaoError::ArithmeticOverflow))?;
+
+        if total_council > 0 {
+            // Use multiplication to avoid integer-division truncation:
+            // yes_council > no_council  ⟺  yes_council * 2 > total_council
+            let yes_council_double = (self.yes_votes_council as u64)
+                .checked_mul(2)
+                .ok_or(error!(crate::error::DaoError::ArithmeticOverflow))?;
+
+            if yes_council_double <= total_council as u64 {
+                return Ok(false); // Council veto: tie or majority no
+            }
+        }
+
+        Ok(true)
     }
 }

@@ -1,5 +1,8 @@
 #![recursion_limit = "1024"]
-#![allow(deprecated)] // Suppress Anchor 0.31.1 internal deprecation warnings
+// Anchor 0.31.1's #[program] macro calls AccountInfo::realloc internally,
+// which rustc flags as deprecated (superseded by AccountInfo::resize).
+// This is an upstream issue — nothing in our code uses the deprecated API.
+#![allow(deprecated)]
 
 use anchor_lang::prelude::*;
 
@@ -155,7 +158,7 @@ pub mod cipher_dao_voting {
         )
     }
 
-    /// Proposes admin authority transfer (SECURITY FIX #4 - Step 1)
+    /// Proposes admin authority transfer (SECURITY FIX #4)
     ///
     /// # Security
     /// - Current admin only
@@ -168,7 +171,7 @@ pub mod cipher_dao_voting {
         instructions::transfer_admin::handler(ctx, new_admin)
     }
 
-    /// Accepts admin authority transfer (SECURITY FIX #4 - Step 2)
+    /// Accepts admin authority transfer (SECURITY FIX #4)
     ///
     /// # Security
     /// - Only pending admin can accept
@@ -202,5 +205,20 @@ pub mod cipher_dao_voting {
     /// This is optional - votes can stay on-chain indefinitely as historical record
     pub fn close_vote(ctx: Context<CloseVote>) -> Result<()> {
         instructions::close_vote::handler(ctx)
+    }
+
+    /// Closes a council credits account to reclaim rent (SECURITY FIX VULN-05)
+    ///
+    /// # Motivation
+    /// The `cast_vote` instruction always creates a `council_credits` PDA via
+    /// `init_if_needed`, even for governance votes where it is never used. This
+    /// instruction lets the wallet owner recover that locked rent at any time.
+    ///
+    /// # Security
+    /// - Only the wallet recorded in council_credits.wallet can close it
+    /// - Closing does not affect any on-chain vote tallies (stored on Proposal)
+    /// - A new tracker is created automatically on the next council vote
+    pub fn close_council_credits(ctx: Context<CloseCouncilCredits>) -> Result<()> {
+        instructions::close_council_credits::handler(ctx)
     }
 }

@@ -1,0 +1,90 @@
+# ==============================================================
+# CipherDAO Voting Program — Docker Compose
+# ==============================================================
+#
+# Services
+#   build      — compiles the BPF/SBF program
+#   localnet   — persistent solana-test-validator with program deployed
+#   test       — Anchor test suite (waits for localnet to be healthy)
+#   verify     — Kani formal verification (self-contained, no validator)
+#
+# Quick start:
+#   docker compose run --rm build       # compile program
+#   docker compose up  localnet         # start local validator
+#   docker compose run --rm test        # run tests against localnet
+#   docker compose run --rm verify      # run Kani proofs
+# ==============================================================
+
+services:
+
+  # ── Program build ──────────────────────────────────────────────────────────
+  build:
+    build:
+      context: .
+      target: builder
+    image: cipher-dao-voting:builder
+    volumes:
+      - target:/app/target
+    command: anchor build
+
+  # ── Local validator ────────────────────────────────────────────────────────
+  localnet:
+    build:
+      context: .
+      target: builder
+    image: cipher-dao-voting:builder
+    volumes:
+      - target:/app/target
+      - ledger:/root/.config/solana/test-ledger
+    ports:
+      - "8899:8899"    # JSON-RPC
+      - "8900:8900"    # WebSocket
+    command: >
+      solana-test-validator
+        --reset
+        --bpf-program Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm
+          target/deploy/cipher_dao_voting.so
+        --log
+    healthcheck:
+      test:
+        - "CMD-SHELL"
+        - "solana cluster-version --url http://localhost:8899 >/dev/null 2>&1"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 15s
+
+  # ── Test suite ─────────────────────────────────────────────────────────────
+  test:
+    build:
+      context: .
+      target: test
+    image: cipher-dao-voting:test
+    volumes:
+      - target:/app/target
+    environment:
+      ANCHOR_PROVIDER_URL: http://localnet:8899
+      ANCHOR_WALLET: /root/.config/solana/id.json
+    depends_on:
+      localnet:
+        condition: service_healthy
+    command: anchor test --skip-local-validator
+
+  # ── Kani formal verification ───────────────────────────────────────────────
+  verify:
+    build:
+      context: .
+      target: kani
+    image: cipher-dao-voting:kani
+    volumes:
+      - kani-proofs:/app/kani_verification/proofs
+    command: ./verify.sh
+
+# ── Named volumes ──────────────────────────────────────────────────────────
+volumes:
+  target:
+    driver: local
+  ledger:
+    driver: local
+  kani-proofs:
+    driver: local

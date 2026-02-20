@@ -95,3 +95,13 @@ pub struct AdminTransferCompleted {
     pub new_admin: Pubkey,
     pub timestamp: i64,
 }
+
+/// Emitted when a council credits account is closed (SECURITY FIX VULN-05)
+#[event]
+pub struct CouncilCreditsClosed {
+    pub wallet: Pubkey,
+    pub year_month: u32,
+    pub used_count: u8,
+    pub rent_returned: u64,
+    pub timestamp: i64,
+}

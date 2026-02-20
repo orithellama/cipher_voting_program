@@ -31,14 +31,20 @@ use super::{VoteDirection, VoteKind};
 /// ## Design Decision: NFT Transferability
 ///
 /// The current design ALLOWS NFT transfers during voting periods.
-/// This is a conscious trade-off:
-/// - Maintains NFT liquidity and market activity
-/// - Prevents retroactive vote manipulation
-/// - Allows same NFTs to be used by multiple voters (inflation attack)
+/// This is a conscious, documented trade-off:
+/// - Maintains NFT liquidity and market activity during proposals
+/// - Prevents retroactive vote manipulation (snapshots are immutable)
+/// - Accepts that the same physical NFTs can be counted by multiple voters
+///   if transferred between wallets during an active proposal window
 ///
-/// Alternative designs (not implemented):
-/// - NFT locking during voting (reduces liquidity)
-/// - Ownership verification at finalization (expensive, doesn't prevent transfer attacks)
+/// VULN-03 (ACKNOWLEDGED): A coordinated ring of N wallets sharing the same NFTs
+/// can contribute up to (tier_power × N) GP from a single set of NFTs.
+///
+/// Mitigation options (pending architectural refactor):
+/// - Per-NFT vote tracking PDA `[b"voted_mint", proposal, mint]` — deduplicate mints
+///   globally across all voters on a single proposal (no double-count possible)
+/// - NFT escrow/locking during voting (eliminates transfer but reduces liquidity)
+/// - Snapshot voting (snapshot ownership at proposal creation; requires off-chain indexer)
 ///
 /// # Security
 /// - PDA derivation enforces one vote per (proposal, voter, vote_kind)

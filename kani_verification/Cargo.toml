@@ -1,0 +1,22 @@
+[package]
+name = "cipher-dao-voting-verification"
+version = "0.1.0"
+edition = "2021"
+
+# Standalone crate — excluded from the parent Anchor workspace
+[workspace]
+
+# All proofs are self-contained pure-Rust harnesses.
+# No Anchor/Solana runtime dependencies are needed —
+# removing them keeps Kani compilation fast and deterministic.
+[dependencies]
+
+[lib]
+name = "cipher_dao_voting_verification"
+path = "src/lib.rs"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
