@@ -1,6 +1,4 @@
 use anchor_lang::prelude::*;
-use anchor_spl::token::TokenAccount;
-use mpl_token_metadata::accounts::Metadata;
 use std::collections::HashSet;
 use crate::{
     error::DaoError,
@@ -8,6 +6,25 @@ use crate::{
     seeds::{vote_kind_to_u8, COUNCIL_CREDITS_SEED, VOTE_SEED},
     state::{CouncilCreditTracker, DaoConfig, Proposal, ProposalStatus, Vote, VoteDirection, VoteKind},
 };
+
+/// Metaplex Core program — owns all MPL Core asset accounts on-chain
+const MPL_CORE_PROGRAM_ID: Pubkey = pubkey!("CoREENxT6tW1HoK8ypY1SxRMZTcVPm7R94rH4PZNhX7d");
+
+/// MPL Core BaseAssetV1 key discriminant (first byte of account data)
+const ASSET_V1_KEY: u8 = 1;
+
+/// UpdateAuthority::Collection discriminant in MPL Core borsh layout
+const UPDATE_AUTHORITY_COLLECTION: u8 = 2;
+
+/// MPL Core asset account binary layout (no Anchor 8-byte prefix — raw borsh):
+///   [0]      key        (1 byte)   — must be ASSET_V1_KEY (1)
+///   [1..33]  owner      (32 bytes) — wallet that owns this asset
+///   [33]     ua_variant (1 byte)   — UpdateAuthority enum discriminant
+///   [34..66] ua_pubkey  (32 bytes) — collection pubkey when ua_variant == 2
+const ASSET_OWNER_OFFSET: usize = 1;
+const ASSET_UA_VARIANT_OFFSET: usize = 33;
+const ASSET_UA_PUBKEY_OFFSET: usize = 34;
+const ASSET_MIN_LEN: usize = 66; // 1 + 32 + 1 + 32
 
 /// Designated council wallets with unlimited voting power
 /// Production values from CipherDAO configuration
@@ -61,8 +78,9 @@ pub struct CastVote<'info> {
     pub clock: Sysvar<'info, Clock>,
 
     // Remaining accounts (for Governance votes only):
-    // [0..n]: Token accounts owned by voter (SPL Token accounts)
-    // Each token account should contain 1 NFT from the Owl collection
+    // [0..n]: MPL Core asset accounts (one per Owl NFT owned by voter)
+    //         Each account must be owned by MPL_CORE_PROGRAM_ID,
+    //         have owner == voter, and collection == dao_config.owl_collection.
 }
 
 pub fn handler(
@@ -96,95 +114,61 @@ pub fn handler(
 
     match vote_kind {
         VoteKind::Governance => {
-            // Governance vote: Verify NFT ownership and calculate power
+            // Governance vote: Verify MPL Core Owl NFT ownership and calculate power.
+            // Each remaining_account is an MPL Core asset account (BaseAssetV1).
+            // We read the account bytes directly — no token accounts or metadata PDAs needed.
             let remaining_accounts = &ctx.remaining_accounts;
             require!(!remaining_accounts.is_empty(), DaoError::NoOwlNfts);
 
-            // SECURITY FIX #5: Track seen mints to prevent duplicate counting
-            let mut seen_mints = HashSet::new();
+            // Prevent the same asset being counted twice
+            let mut seen_assets: HashSet<Pubkey> = HashSet::new();
 
-            // Iterate through NFT token accounts
-            for token_account_info in remaining_accounts.iter() {
-                // SECURITY FIX #6: Fail on invalid accounts instead of silently skipping
+            for asset_info in remaining_accounts.iter() {
+                // Account must be owned by the MPL Core program
                 require!(
-                    token_account_info.owner == &anchor_spl::token::ID,
+                    asset_info.owner == &MPL_CORE_PROGRAM_ID,
                     DaoError::InvalidTokenAccountOwner
                 );
 
-                // Deserialize token account
-                let token_account = TokenAccount::try_deserialize(
-                    &mut &token_account_info.data.borrow()[..]
-                )?;
-
-                // Verify token account is owned by voter
+                // Prevent duplicate asset counting
                 require!(
-                    token_account.owner == *ctx.accounts.voter.key,
-                    DaoError::InvalidTokenAccountOwner
-                );
-
-                // Verify token amount is 1 (NFT)
-                require!(
-                    token_account.amount == 1,
-                    DaoError::InvalidTokenAmount
-                );
-
-                // SECURITY FIX #5: Prevent duplicate NFT counting
-                require!(
-                    seen_mints.insert(token_account.mint),
+                    seen_assets.insert(asset_info.key()),
                     DaoError::DuplicateNft
                 );
 
-                // Get metadata PDA for this mint
-                let (metadata_pda, _) = Pubkey::find_program_address(
-                    &[
-                        b"metadata",
-                        mpl_token_metadata::ID.as_ref(),
-                        token_account.mint.as_ref(),
-                    ],
-                    &mpl_token_metadata::ID,
-                );
+                let data = asset_info.data.borrow();
+                require!(data.len() >= ASSET_MIN_LEN, DaoError::InvalidMetadata);
 
-                // Find metadata account in remaining accounts
-                let metadata_account = remaining_accounts
-                    .iter()
-                    .find(|acc| acc.key() == metadata_pda)
-                    .ok_or(DaoError::InvalidMetadata)?;
+                // First byte must be AssetV1 key discriminant
+                require!(data[0] == ASSET_V1_KEY, DaoError::InvalidMetadata);
 
-                // SECURITY FIX #2: Validate metadata account ownership BEFORE deserialization
+                // Read owner field (bytes 1..33) and verify it is the voter
+                let asset_owner = Pubkey::try_from(&data[ASSET_OWNER_OFFSET..ASSET_OWNER_OFFSET + 32])
+                    .map_err(|_| DaoError::InvalidMetadata)?;
                 require!(
-                    metadata_account.owner == &mpl_token_metadata::ID,
-                    DaoError::InvalidMetadata
+                    asset_owner == *ctx.accounts.voter.key,
+                    DaoError::InvalidTokenAccountOwner
                 );
 
-                // SECURITY FIX #2: Validate account is initialized (not empty)
+                // UpdateAuthority must be Collection variant (discriminant == 2)
                 require!(
-                    !metadata_account.data_is_empty(),
-                    DaoError::InvalidMetadata
+                    data[ASSET_UA_VARIANT_OFFSET] == UPDATE_AUTHORITY_COLLECTION,
+                    DaoError::InvalidCollection
                 );
 
-                // Deserialize metadata
-                let metadata = Metadata::safe_deserialize(&metadata_account.data.borrow())?;
+                // Read collection pubkey (bytes 34..66) and verify against DAO config
+                let collection_key = Pubkey::try_from(&data[ASSET_UA_PUBKEY_OFFSET..ASSET_UA_PUBKEY_OFFSET + 32])
+                    .map_err(|_| DaoError::InvalidCollection)?;
+                require!(
+                    collection_key == dao_config.owl_collection,
+                    DaoError::InvalidCollection
+                );
 
-                // Verify collection
-                if let Some(collection) = metadata.collection {
-                    require!(
-                        collection.verified && collection.key == dao_config.owl_collection,
-                        DaoError::InvalidCollection
-                    );
-                } else {
-                    return Err(DaoError::InvalidCollection.into());
-                }
-
-                // SECURITY FIX VULN-06: Use checked_add instead of saturating_add.
-                // saturating_add silently capped at 255, corrupting owl_count_snapshot
-                // for wallets with 256+ NFTs. checked_add returns an explicit error,
-                // preventing snapshot misreports in the immutable vote record.
-                // In practice, tier 3 is reached at tier_3_threshold owls (default 6),
-                // so providing 256+ NFTs is nonsensical and should be rejected.
+                // SECURITY: Use checked_add to catch arithmetic overflow
                 owl_count = owl_count.checked_add(1).ok_or(DaoError::ArithmeticOverflow)?;
             }
 
-            // Require at least 1 Owl NFT
+            // Require at least 1 verified Owl NFT
             require!(owl_count > 0, DaoError::NoOwlNfts);
 
             // Calculate governance power from NFT count
