@@ -76,7 +76,7 @@ pub fn handler(
         timestamp: clock.unix_timestamp,
     });
 
-    msg!("CipherDAO initialized successfully");
+    msg!("balddev DAO initialized successfully");
     msg!("   Admin: {}", dao_config.admin);
     msg!("   Owl Collection: {}", dao_config.owl_collection);
     msg!("   Tiers: [{}, {}, {}]", tier_1_threshold, tier_2_threshold, tier_3_threshold);

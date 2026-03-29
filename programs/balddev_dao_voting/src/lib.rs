@@ -17,7 +17,7 @@ pub mod state;
 pub use crate::instructions::*;
 
 #[program]
-pub mod cipher_dao_voting {
+pub mod balddev_dao_voting {
     use super::*;
 
     /// Initializes the DAO configuration singleton

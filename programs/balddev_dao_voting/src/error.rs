@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-/// Program-wide error codes for CipherDAO Voting
+/// Program-wide error codes for balddev DAO Voting
 #[error_code]
 pub enum DaoError {
     /// Tier thresholds are not in ascending order

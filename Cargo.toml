@@ -1,10 +1,10 @@
 # ===========================================
-# CipherDAO Voting Program Workspace Manifest
+# balddev DAO Voting Program Workspace Manifest
 # ===========================================
 
 [workspace]
 members = [
-    "programs/cipher_dao_voting",
+    "programs/balddev_dao_voting",
 ]
 resolver = "2"
 

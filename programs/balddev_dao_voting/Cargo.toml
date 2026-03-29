@@ -1,8 +1,8 @@
 [package]
-name = "cipher_dao_voting"
+name = "balddev_dao_voting"
 version = "1.0.0"
 edition = "2021"
-authors = ["CipherLabs X Security Team <security@cipherlabsx.com>"]
+authors = ["balddev Security Team <https://x.com/balddev>"]
 license = "MIT"
 publish = false
 

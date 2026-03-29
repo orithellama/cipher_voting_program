@@ -1,16 +1,16 @@
-CipherDAO Voting — Kani Full Proof
+balddev DAO Voting — Kani Full Proof
 Generated: Fri Feb 20 21:40:11 CET 2026
 Harnesses: 34
 ══════════════════════════════════════════════════════
 
 ── prove_calculate_gp_below_tier1 ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.40s
 Checking harness dao_proofs::prove_calculate_gp_below_tier1...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a2dea2de504fe5f7__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs30prove_calculate_gp_below_tier1.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-a2dea2de504fe5f7__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs30prove_calculate_gp_below_tier1.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -58,12 +58,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_calculate_gp_tier1_band ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_calculate_gp_tier1_band...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-0f9e77933f6a422c__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs29prove_calculate_gp_tier1_band.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-0f9e77933f6a422c__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs29prove_calculate_gp_tier1_band.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -111,12 +111,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_calculate_gp_tier2_band ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.10s
 Checking harness dao_proofs::prove_calculate_gp_tier2_band...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-94f651fe3ef8123f__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs29prove_calculate_gp_tier2_band.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-94f651fe3ef8123f__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs29prove_calculate_gp_tier2_band.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -169,12 +169,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_calculate_gp_tier3_and_above ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_calculate_gp_tier3_and_above...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-70cb95aa33fe4e6d__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs34prove_calculate_gp_tier3_and_above.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-70cb95aa33fe4e6d__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs34prove_calculate_gp_tier3_and_above.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -232,12 +232,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_calculate_gp_monotone_non_decreasing ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_calculate_gp_monotone_non_decreasing...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a84700077ccfe884__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_calculate_gp_monotone_non_decreasing.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-a84700077ccfe884__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs42prove_calculate_gp_monotone_non_decreasing.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -645,12 +645,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_yes_votes_gp_increment_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.12s
 Checking harness dao_proofs::prove_yes_votes_gp_increment_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-b66e8819029c1162__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_yes_votes_gp_increment_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-b66e8819029c1162__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs33prove_yes_votes_gp_increment_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -735,12 +735,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_no_votes_gp_increment_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.09s
 Checking harness dao_proofs::prove_no_votes_gp_increment_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-31b86162f34c3272__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_no_votes_gp_increment_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-31b86162f34c3272__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs32prove_no_votes_gp_increment_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -825,12 +825,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_yes_votes_council_increment_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_yes_votes_council_increment_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-9bddb02a1dbfb420__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_yes_votes_council_increment_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-9bddb02a1dbfb420__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs38prove_yes_votes_council_increment_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -910,12 +910,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_no_votes_council_increment_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_no_votes_council_increment_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a4a59979bf9c4ac0__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs37prove_no_votes_council_increment_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-a4a59979bf9c4ac0__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs37prove_no_votes_council_increment_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -995,12 +995,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_proposal_count_increment_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_proposal_count_increment_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-cb5f02af02604500__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs35prove_proposal_count_increment_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-cb5f02af02604500__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs35prove_proposal_count_increment_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1080,12 +1080,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_yes_pct_scaled_overflow_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_yes_pct_scaled_overflow_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-7f4aa21fcab19943__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs34prove_yes_pct_scaled_overflow_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-7f4aa21fcab19943__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs34prove_yes_pct_scaled_overflow_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1166,12 +1166,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_threshold_scaled_overflow_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_threshold_scaled_overflow_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-cdea51fcfdbdae13__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_threshold_scaled_overflow_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-cdea51fcfdbdae13__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs36prove_threshold_scaled_overflow_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1256,12 +1256,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_owl_count_checked_add_safe ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.59s
 Checking harness dao_proofs::prove_owl_count_checked_add_safe...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-ae7f2f1c25d2fdba__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_owl_count_checked_add_safe.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-ae7f2f1c25d2fdba__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs32prove_owl_count_checked_add_safe.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1341,12 +1341,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_zero_total_gp_never_passes ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_zero_total_gp_never_passes...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-57f09a1add1a0e27__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs32prove_zero_total_gp_never_passes.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-57f09a1add1a0e27__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs32prove_zero_total_gp_never_passes.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1408,12 +1408,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_quorum_not_met_never_passes ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_quorum_not_met_never_passes...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-8b4bf53a68cdc44a__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_quorum_not_met_never_passes.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-8b4bf53a68cdc44a__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs33prove_quorum_not_met_never_passes.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1478,12 +1478,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_threshold_zero_now_rejected ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.10s
 Checking harness dao_proofs::prove_threshold_zero_now_rejected...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-4f43d6ac2d7a1265__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs33prove_threshold_zero_now_rejected.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-4f43d6ac2d7a1265__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs33prove_threshold_zero_now_rejected.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1553,12 +1553,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_threshold_100_requires_unanimous_yes ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_threshold_100_requires_unanimous_yes...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-35f0dbf340d0a416__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_threshold_100_requires_unanimous_yes.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-35f0dbf340d0a416__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs42prove_threshold_100_requires_unanimous_yes.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1617,12 +1617,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_threshold_51_enforces_majority ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_threshold_51_enforces_majority...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-84050dd6361f9628__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_threshold_51_enforces_majority.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-84050dd6361f9628__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs36prove_threshold_51_enforces_majority.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1687,12 +1687,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_unlimited_wallet_always_has_credits ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_unlimited_wallet_always_has_credits...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-f9e8710aef99c9bf__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs41prove_unlimited_wallet_always_has_credits.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-f9e8710aef99c9bf__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs41prove_unlimited_wallet_always_has_credits.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1734,12 +1734,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_normal_wallet_limited_by_quota ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_normal_wallet_limited_by_quota...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-eefe3ffcff910c1f__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_normal_wallet_limited_by_quota.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-eefe3ffcff910c1f__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs36prove_normal_wallet_limited_by_quota.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1798,12 +1798,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_increment_used_saturating_never_panics ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_increment_used_saturating_never_panics...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-c778f3b87680ff6e__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs44prove_increment_used_saturating_never_panics.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-c778f3b87680ff6e__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs44prove_increment_used_saturating_never_panics.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1877,12 +1877,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_increment_used_no_op_for_unlimited ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_increment_used_no_op_for_unlimited...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-150dc602510dd4df__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs40prove_increment_used_no_op_for_unlimited.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-150dc602510dd4df__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs40prove_increment_used_no_op_for_unlimited.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1924,12 +1924,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_vote_rejected_before_starts_at ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_vote_rejected_before_starts_at...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-25352394bdf7de41__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_vote_rejected_before_starts_at.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-25352394bdf7de41__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs36prove_vote_rejected_before_starts_at.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -1988,12 +1988,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_vote_rejected_in_last_60_seconds ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_vote_rejected_in_last_60_seconds...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-99231fffb6bbb097__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_vote_rejected_in_last_60_seconds.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-99231fffb6bbb097__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs38prove_vote_rejected_in_last_60_seconds.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2057,12 +2057,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_vote_accepted_in_valid_window ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_vote_accepted_in_valid_window...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-72c53345c86c5d60__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs35prove_vote_accepted_in_valid_window.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-72c53345c86c5d60__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs35prove_vote_accepted_in_valid_window.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2126,12 +2126,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_ends_at_buffer_saturating_never_underflows ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_ends_at_buffer_saturating_never_underflows...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-53c22ba62d7549ee__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs48prove_ends_at_buffer_saturating_never_underflows.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-53c22ba62d7549ee__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs48prove_ends_at_buffer_saturating_never_underflows.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2206,12 +2206,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_transfer_admin_rejects_default_pubkey ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_transfer_admin_rejects_default_pubkey...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-9079a697b4a28aac__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_default_pubkey.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-9079a697b4a28aac__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_default_pubkey.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2270,12 +2270,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_transfer_admin_rejects_system_program ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_transfer_admin_rejects_system_program...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-a0567d4cc21c8082__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_system_program.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-a0567d4cc21c8082__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs43prove_transfer_admin_rejects_system_program.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2334,12 +2334,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_update_config_now_guards_zero_pubkey ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_update_config_now_guards_zero_pubkey...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-7a7af544b25afba0__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_update_config_now_guards_zero_pubkey.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-7a7af544b25afba0__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs42prove_update_config_now_guards_zero_pubkey.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2409,12 +2409,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_tier_thresholds_ascending_validation ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
 Checking harness dao_proofs::prove_tier_thresholds_ascending_validation...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-b110e06cae4600e7__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs42prove_tier_thresholds_ascending_validation.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-b110e06cae4600e7__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs42prove_tier_thresholds_ascending_validation.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2478,12 +2478,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_tier_powers_ascending_validation ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
 Checking harness dao_proofs::prove_tier_powers_ascending_validation...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-fccd776ae91cd458__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs38prove_tier_powers_ascending_validation.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-fccd776ae91cd458__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs38prove_tier_powers_ascending_validation.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2542,12 +2542,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_tier_powers_capped_at_100 ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.07s
 Checking harness dao_proofs::prove_tier_powers_capped_at_100...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-21b6f1a5d32103a4__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs31prove_tier_powers_capped_at_100.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-21b6f1a5d32103a4__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs31prove_tier_powers_capped_at_100.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2611,12 +2611,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_council_veto_blocks_passing_gp ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_council_veto_blocks_passing_gp...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-e83387816728802c__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs36prove_council_veto_blocks_passing_gp.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-e83387816728802c__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs36prove_council_veto_blocks_passing_gp.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions
@@ -2680,12 +2680,12 @@ Complete - 1 successfully verified harnesses, 0 failures, 1 total.
 
 ── prove_no_council_votes_gp_alone_decides ──
 Kani Rust Verifier 0.67.0 (cargo plugin)
-   Compiling cipher-dao-voting-verification v0.1.0 (/Users/llama/codespaces/cipher-dao-voting-program/kani_verification)
+   Compiling balddev-dao-voting-verification v0.1.0 (/Users/llama/codespaces/balddev-dao-voting-program/kani_verification)
     Finished `dev` profile [optimized + debuginfo] target(s) in 0.08s
 Checking harness dao_proofs::prove_no_council_votes_gp_alone_decides...
 CBMC 6.8.0 (cbmc-6.8.0)
 CBMC version 6.8.0 (cbmc-6.8.0) 64-bit arm64 macos
-Reading GOTO program from file /Users/llama/codespaces/cipher-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/cipher_dao_voting_verification-23c8c4475c8eb370__RNvNtCscvvYPgxbLPA_30cipher_dao_voting_verification10dao_proofs39prove_no_council_votes_gp_alone_decides.out
+Reading GOTO program from file /Users/llama/codespaces/balddev-dao-voting-program/kani_verification/target/kani/aarch64-apple-darwin/debug/deps/balddev_dao_voting_verification-23c8c4475c8eb370__RNvNtCscvvYPgxbLPA_30balddev_dao_voting_verification10dao_proofs39prove_no_council_votes_gp_alone_decides.out
 Generating GOTO Program
 Adding CPROVER library (arm64)
 Removal of function pointers and virtual functions

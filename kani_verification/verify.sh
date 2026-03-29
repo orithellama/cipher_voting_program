@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CipherDAO Voting — Kani Verification Runner
+# balddev DAO Voting — Kani Verification Runner
 # Usage:
 #   ./verify.sh               — run all 34 harnesses (full proof)
 #   ./verify.sh --quick       — run all with bounds for speed
@@ -63,7 +63,7 @@ cd "$SCRIPT_DIR"
 
 # ── --list ──────────────────────────────────────────────────────────────────
 if [[ "${1:-}" == "--list" ]]; then
-  echo "CipherDAO Voting — Kani Harnesses (${#ALL_HARNESSES[@]} total)"
+  echo "balddev DAO Voting — Kani Harnesses (${#ALL_HARNESSES[@]} total)"
   echo "─────────────────────────────────────────────────────────"
   for h in "${ALL_HARNESSES[@]}"; do
     echo "  $h"
@@ -84,7 +84,7 @@ if [[ "${1:-}" == "--quick" ]]; then
   OUT="$PROOFS_DIR/kani_quick_proof_${TIMESTAMP}.txt"
   echo "Running quick verification (bounded) — saving to $OUT"
   {
-    echo "CipherDAO Voting — Kani Quick Proof"
+    echo "balddev DAO Voting — Kani Quick Proof"
     echo "Generated: $(date)"
     echo "Harnesses: ${#ALL_HARNESSES[@]}"
     echo "══════════════════════════════════════════════════════"
@@ -103,7 +103,7 @@ fi
 OUT="$PROOFS_DIR/kani_full_proof_${TIMESTAMP}.txt"
 echo "Running full Kani verification (${#ALL_HARNESSES[@]} harnesses) — saving to $OUT"
 {
-  echo "CipherDAO Voting — Kani Full Proof"
+  echo "balddev DAO Voting — Kani Full Proof"
   echo "Generated: $(date)"
   echo "Harnesses: ${#ALL_HARNESSES[@]}"
   echo "══════════════════════════════════════════════════════"

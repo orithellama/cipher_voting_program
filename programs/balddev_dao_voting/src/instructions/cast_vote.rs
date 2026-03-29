@@ -27,7 +27,7 @@ const ASSET_UA_PUBKEY_OFFSET: usize = 34;
 const ASSET_MIN_LEN: usize = 66; // 1 + 32 + 1 + 32
 
 /// Designated council wallets with unlimited voting power
-/// Production values from CipherDAO configuration
+/// Production values from balddev DAO configuration
 const COUNCIL_WALLET_1: &str = "x9QDWHuHZFBfvna9hYKV2ax9j7M482muVvX14tfeNAn";
 const COUNCIL_WALLET_2: &str = "683YtLApWepio8Biaqkz2rQaewQp1Rm9Cbuh2vA5YtMS";
 

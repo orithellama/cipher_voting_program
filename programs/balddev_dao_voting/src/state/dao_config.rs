@@ -2,7 +2,7 @@ use anchor_lang::prelude::*;
 
 /// DAO Configuration (Singleton Account)
 ///
-/// Stores global parameters for the CipherDAO governance system.
+/// Stores global parameters for the balddev DAO governance system.
 /// This account is initialized once and can only be modified by the admin.
 ///
 /// # Security

@@ -1,5 +1,5 @@
 # ==============================================================
-# CipherDAO Voting Program — Makefile
+# balddev DAO Voting Program — Makefile
 # ==============================================================
 #
 # Common targets:
@@ -24,7 +24,7 @@
 
 PROGRAM_ID := Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm
 KANI_DIR   := kani_verification
-SO_FILE    := target/deploy/cipher_dao_voting.so
+SO_FILE    := target/deploy/balddev_dao_voting.so
 
 # ── Build ──────────────────────────────────────────────────────────────────
 
@@ -132,6 +132,6 @@ id:
 
 ## Show annotated target list
 help:
-	@echo "CipherDAO Voting Program — available make targets"
+	@echo "balddev DAO Voting Program — available make targets"
 	@echo "──────────────────────────────────────────────────"
 	@grep -E '^## ' $(MAKEFILE_LIST) | sed 's/## /  /'

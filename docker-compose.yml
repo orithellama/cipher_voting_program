@@ -1,5 +1,5 @@
 # ==============================================================
-# CipherDAO Voting Program — Docker Compose
+# balddev DAO Voting Program — Docker Compose
 # ==============================================================
 #
 # Services
@@ -22,7 +22,7 @@ services:
     build:
       context: .
       target: builder
-    image: cipher-dao-voting:builder
+    image: balddev-dao-voting:builder
     volumes:
       - target:/app/target
     command: anchor build
@@ -32,7 +32,7 @@ services:
     build:
       context: .
       target: builder
-    image: cipher-dao-voting:builder
+    image: balddev-dao-voting:builder
     volumes:
       - target:/app/target
       - ledger:/root/.config/solana/test-ledger
@@ -43,7 +43,7 @@ services:
       solana-test-validator
         --reset
         --bpf-program Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm
-          target/deploy/cipher_dao_voting.so
+          target/deploy/balddev_dao_voting.so
         --log
     healthcheck:
       test:
@@ -59,7 +59,7 @@ services:
     build:
       context: .
       target: test
-    image: cipher-dao-voting:test
+    image: balddev-dao-voting:test
     volumes:
       - target:/app/target
     environment:
@@ -75,7 +75,7 @@ services:
     build:
       context: .
       target: kani
-    image: cipher-dao-voting:kani
+    image: balddev-dao-voting:kani
     volumes:
       - kani-proofs:/app/kani_verification/proofs
     command: ./verify.sh

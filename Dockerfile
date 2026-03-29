@@ -1,5 +1,5 @@
 # ==============================================================
-# CipherDAO Voting Program — Multi-stage Dockerfile
+# balddev DAO Voting Program — Multi-stage Dockerfile
 # ==============================================================
 #
 # Stages
@@ -10,8 +10,8 @@
 #   kani       — Kani formal verification (nightly Rust)
 #
 # Build a specific stage:
-#   docker build --target builder -t cipher-dao-voting:builder .
-#   docker build --target kani    -t cipher-dao-voting:kani    .
+#   docker build --target builder -t balddev-dao-voting:builder .
+#   docker build --target kani    -t balddev-dao-voting:kani    .
 # ==============================================================
 
 ARG RUST_VERSION=1.83
@@ -72,13 +72,13 @@ WORKDIR /app
 # Copy workspace and program manifests only so Docker can cache the dep layer
 # independently of source changes.
 COPY Cargo.toml Cargo.lock ./
-COPY programs/cipher_dao_voting/Cargo.toml \
-     programs/cipher_dao_voting/Cargo.toml
+COPY programs/balddev_dao_voting/Cargo.toml \
+     programs/balddev_dao_voting/Cargo.toml
 
 # Stub src so cargo can resolve the dependency graph
-RUN mkdir -p programs/cipher_dao_voting/src && \
+RUN mkdir -p programs/balddev_dao_voting/src && \
     printf '#![allow(unused)]\nfn placeholder() {}\n' \
-        > programs/cipher_dao_voting/src/lib.rs && \
+        > programs/balddev_dao_voting/src/lib.rs && \
     cargo fetch
 
 # ── builder: compile the BPF/SBF program ─────────────────────────────────────
@@ -87,7 +87,7 @@ FROM deps AS builder
 COPY . .
 
 RUN anchor build && \
-    ls -lh target/deploy/cipher_dao_voting.so
+    ls -lh target/deploy/balddev_dao_voting.so
 
 # ── test: Anchor / TypeScript test runner ─────────────────────────────────────
 FROM builder AS test

@@ -1,10 +1,10 @@
-# CipherDAO Voting Program
+# balddev DAO Voting Program
 
 [![Anchor](https://img.shields.io/badge/anchor-0.31.1-blue)](https://www.anchor-lang.com/)
 [![Solana](https://img.shields.io/badge/solana-2.1.0-purple)](https://solana.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-On-chain governance for the Cipher Ecosystem. NFT-weighted votes from Owl holders, combined with a council veto layer for early-stage protection.
+On-chain governance for the balddev ecosystem. NFT-weighted votes from Owl holders, combined with a council veto layer for early-stage protection.
 
 **Program ID:** `Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm`
 
@@ -54,7 +54,7 @@ Each wallet gets one council vote per calendar month. The two hardcoded council 
 
 ```bash
 git clone <repo-url>
-cd cipher-dao-voting-program
+cd balddev-dao-voting-program
 anchor build
 anchor test
 ```
@@ -84,7 +84,7 @@ make deploy-mainnet
 ## Project structure
 
 ```
-programs/cipher_dao_voting/src/
+programs/balddev_dao_voting/src/
 ├── lib.rs
 ├── error.rs
 ├── events.rs
@@ -140,7 +140,7 @@ A full CVSS audit was completed and all findings resolved. See [SECURITY_AUDIT.m
 | VULN-05 | Governance voters charged rent for unused council credits PDA | Fixed |
 | VULN-06 | `owl_count` used `saturating_add` — could silently cap at 255 | Fixed |
 
-To report a vulnerability: security@cipherlabsx.com
+To report a vulnerability: https://x.com/balddev
 
 ---
 
@@ -163,4 +163,4 @@ MIT. See [LICENSE](./LICENSE).
 
 ---
 
-[cipherlabsx.com](https://cipherlabsx.com) · [@cipherlabsx](https://twitter.com/cipherlabsx)
+[x.com/balddev](https://x.com/balddev) · [@balddev](https://x.com/balddev)

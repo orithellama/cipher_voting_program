@@ -1,5 +1,5 @@
 /**
- * CipherDAO Voting Program Deployment Script
+ * balddev DAO Voting Program Deployment Script
  *
  * This script deploys and initializes the DAO with production configuration.
  * Run with: anchor run deploy
@@ -7,7 +7,7 @@
 
 import * as anchor from "@coral-xyz/anchor";
 import { Program } from "@coral-xyz/anchor";
-import { CipherDaoVoting } from "../target/types/cipher_dao_voting";
+import { BalddevDaoVoting } from "../target/types/balddev_dao_voting";
 import { PublicKey, SystemProgram } from "@solana/web3.js";
 
 // Production Configuration
@@ -29,10 +29,10 @@ export async function deploy(provider: anchor.AnchorProvider) {
   // Configure client to use the provider
   anchor.setProvider(provider);
 
-  const program = anchor.workspace.CipherDaoVoting as Program<CipherDaoVoting>;
+  const program = anchor.workspace.BalddevDaoVoting as Program<BalddevDaoVoting>;
   const wallet = provider.wallet as anchor.Wallet;
 
-  console.log("\nCipherDAO Voting Program Deployment");
+  console.log("\nbalddev DAO Voting Program Deployment");
   console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
   console.log(`Program ID: ${program.programId.toBase58()}`);
   console.log(`Deployer: ${wallet.publicKey.toBase58()}`);

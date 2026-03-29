@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "cipher-dao-voting-verification"
+name = "balddev-dao-voting-verification"
 version = "0.1.0"

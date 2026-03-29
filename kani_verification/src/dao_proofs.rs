@@ -1,4 +1,4 @@
-// CipherDAO Voting — Kani Formal Verification Proofs (Post-Fix)
+// balddev DAO Voting — Kani Formal Verification Proofs (Post-Fix)
 //
 // Each proof is sourced directly from the program code it models.
 // File references point to the exact lines being verified.

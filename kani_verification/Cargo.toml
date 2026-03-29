@@ -1,5 +1,5 @@
 [package]
-name = "cipher-dao-voting-verification"
+name = "balddev-dao-voting-verification"
 version = "0.1.0"
 edition = "2021"
 
@@ -12,7 +12,7 @@ edition = "2021"
 [dependencies]
 
 [lib]
-name = "cipher_dao_voting_verification"
+name = "balddev_dao_voting_verification"
 path = "src/lib.rs"
 
 [profile.dev]

@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# CipherDAO Mainnet Deployment Script
+# balddev DAO Mainnet Deployment Script
 # Usage: ./scripts/deploy-mainnet.sh
 
 set -e
 
-echo "CipherDAO Mainnet Deployment Script"
+echo "balddev DAO Mainnet Deployment Script"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo ""
 
@@ -98,12 +98,12 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 
 anchor build
 
-if [ ! -f "target/deploy/cipher_dao_voting.so" ]; then
+if [ ! -f "target/deploy/balddev_dao_voting.so" ]; then
     echo "${RED}Build failed. Binary not found.${NC}"
     exit 1
 fi
 
-BINARY_SIZE=$(ls -lh target/deploy/cipher_dao_voting.so | awk '{print $5}')
+BINARY_SIZE=$(ls -lh target/deploy/balddev_dao_voting.so | awk '{print $5}')
 echo "${GREEN}Build successful (Binary size: $BINARY_SIZE)${NC}"
 echo ""
 

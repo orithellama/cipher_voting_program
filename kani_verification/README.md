@@ -1,6 +1,6 @@
-# CipherDAO Voting — Kani Formal Verification Suite
+# balddev DAO Voting — Kani Formal Verification Suite
 
-Standalone Kani harness crate for `cipher_dao_voting`.
+Standalone Kani harness crate for `balddev_dao_voting`.
 
 ## Quick Start
 
