@@ -1,10 +1,10 @@
-# balddev DAO Voting Program
+# DAO Voting Program
 
 [![Anchor](https://img.shields.io/badge/anchor-0.31.1-blue)](https://www.anchor-lang.com/)
 [![Solana](https://img.shields.io/badge/solana-2.1.0-purple)](https://solana.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-On-chain governance for the balddev ecosystem. NFT-weighted votes from Owl holders, combined with a council veto layer for early-stage protection.
+On-chain governance for DAOs on Solana. The program combines NFT-weighted governance voting with an optional council co-approval layer.
 
 **Program ID:** `Cz7vK7QDJ8MYVUsgYxvEudXEZbAFqGYfzPuhUS5RWKjm`
 
@@ -12,39 +12,43 @@ On-chain governance for the balddev ecosystem. NFT-weighted votes from Owl holde
 
 ## How it works
 
-Governance power comes from Owl NFT holdings. The tiers are configurable at init but default to:
+Governance power is derived from NFT holdings in a configured collection. Tier boundaries and weights are configurable during initialization.
 
-| Owls held | Governance Power |
-|-----------|-----------------|
-| 0         | 0               |
-| 1–2       | 1               |
-| 3–5       | 2               |
-| 6+        | 5               |
+Default tier example:
 
-A proposal passes when two conditions are both met:
-1. Total GP across all yes+no votes reaches `min_quorum_gp`
-2. YES votes represent at least `pass_threshold`% of total GP
+| NFTs held | Governance Power |
+|-----------|------------------|
+| 0         | 0                |
+| 1–2       | 1                |
+| 3–5       | 2                |
+| 6+        | 5                |
 
-Council votes act as a co-requirement. If any council votes exist on a proposal, the council must show a YES majority (strictly more yes than no) or the proposal is blocked regardless of GP outcome. When no council votes are cast, GP alone decides.
+A proposal passes when both conditions are met:
+1. Total governance power across YES + NO votes reaches `min_quorum_gp`
+2. YES votes are at least `pass_threshold`% of total governance power
 
-Each wallet gets one council vote per calendar month. The two hardcoded council wallets and the admin have unlimited council votes.
+Council voting acts as a co-requirement:
+- If any council votes exist, council YES must be strictly greater than council NO
+- If no council votes are cast, governance power voting alone decides the outcome
+
+Each wallet receives one council vote per calendar month. The configured council wallets and admin can vote without this monthly limit.
 
 ---
 
 ## Instructions
 
 | Instruction | Who can call | What it does |
-|-------------|-------------|--------------|
-| `initialize_dao` | Admin (once) | Sets up DAO config — tiers, council quota, owl collection |
-| `create_proposal` | Anyone | Creates a proposal with a voting window and pass threshold |
-| `cast_vote` | Any voter | Casts a governance or council vote; snapshots NFT count at call time |
-| `finalize_proposal` | Anyone | Closes voting after `ends_at` and records Passed/Rejected |
+|-------------|--------------|--------------|
+| `initialize_dao` | Admin (once) | Initializes DAO config, vote tiers, council settings, and NFT collection |
+| `create_proposal` | Anyone | Creates a proposal with voting window and pass threshold |
+| `cast_vote` | Any voter | Casts governance or council vote; snapshots NFT count at vote time |
+| `finalize_proposal` | Anyone | Finalizes after `ends_at` and records Passed/Rejected |
 | `cancel_proposal` | Proposer or admin | Cancels an Active/Draft proposal before it ends |
-| `update_config` | Admin | Updates tier config, quota, or admin key |
-| `transfer_admin` | Admin | Proposes a new admin address (two-step transfer) |
-| `accept_admin` | Pending admin | Completes the admin transfer |
-| `close_vote` | Voter | Reclaims rent from a vote account after proposal is finalized |
-| `close_council_credits` | Wallet owner | Reclaims rent from a council credits tracker account |
+| `update_config` | Admin | Updates tiers, council quota, or admin key |
+| `transfer_admin` | Admin | Starts two-step admin transfer |
+| `accept_admin` | Pending admin | Completes admin transfer |
+| `close_vote` | Voter | Reclaims rent from vote account after finalization |
+| `close_council_credits` | Wallet owner | Reclaims rent from monthly council credit tracker |
 
 ---
 
@@ -54,12 +58,12 @@ Each wallet gets one council vote per calendar month. The two hardcoded council 
 
 ```bash
 git clone <repo-url>
-cd balddev-dao-voting-program
+cd dao-voting-program
 anchor build
 anchor test
 ```
 
-Or with Docker:
+Docker workflow:
 
 ```bash
 docker compose run --rm build
@@ -83,8 +87,8 @@ make deploy-mainnet
 
 ## Project structure
 
-```
-programs/balddev_dao_voting/src/
+```text
+programs/<dao_voting_program>/src/
 ├── lib.rs
 ├── error.rs
 ├── events.rs
@@ -107,7 +111,7 @@ programs/balddev_dao_voting/src/
     └── close_council_credits.rs
 
 kani_verification/          # Formal verification (standalone crate)
-├── src/dao_proofs.rs       # 34 Kani harnesses across 7 domains
+├── src/dao_proofs.rs       # Kani harnesses across governance domains
 └── verify.sh               # Runner script
 ```
 
@@ -115,32 +119,27 @@ kani_verification/          # Formal verification (standalone crate)
 
 ## Formal verification
 
-The `kani_verification/` crate contains 34 [Kani](https://model-checking.github.io/kani/) harnesses covering arithmetic safety, tier logic, voting window bounds, admin authority guards, and the council co-requirement. These are machine-checked proofs, not tests — they cover all possible symbolic inputs within the domain.
+The `kani_verification/` crate includes [Kani](https://model-checking.github.io/kani/) harnesses for arithmetic safety, tier logic, voting-window constraints, authority guards, and council co-approval behavior.
 
 ```bash
-make verify              # full unbounded proof run (~5 min)
+make verify              # full proof run
 make verify-quick        # bounded run with --default-unwind 4
 make verify-one HARNESS=prove_council_veto_blocks_passing_gp
 ```
 
-The last full run is saved in `kani_verification/proofs/`.
+Proof outputs are stored in `kani_verification/proofs/`.
 
 ---
 
 ## Security
 
-A full CVSS audit was completed and all findings resolved. See [SECURITY_AUDIT.md](SECURITY_AUDIT.md) for the complete report. Summary:
+Security-sensitive checks include:
+- Threshold and quorum validation
+- Admin authority guards on configuration updates
+- Council co-approval enforcement during proposal finalization
+- Vote account immutability after creation
 
-| ID | Finding | Status |
-|----|---------|--------|
-| VULN-01 | `pass_threshold = 0` allowed proposals to pass with 0% YES | Fixed |
-| VULN-02 | Council votes were collected but never checked at finalization | Fixed |
-| VULN-03 | NFT transfer inflation — same NFTs votable by multiple wallets | Acknowledged |
-| VULN-04 | `update_config` had no zero-address guard on admin key change | Fixed |
-| VULN-05 | Governance voters charged rent for unused council credits PDA | Fixed |
-| VULN-06 | `owl_count` used `saturating_add` — could silently cap at 255 | Fixed |
-
-To report a vulnerability: https://x.com/balddev
+For vulnerability reports, contact the repository maintainers through your standard private disclosure channel.
 
 ---
 
@@ -159,8 +158,4 @@ anchor deploy --provider.cluster devnet
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
-
----
-
-[x.com/balddev](https://x.com/balddev) · [@balddev](https://x.com/balddev)
+MIT.
